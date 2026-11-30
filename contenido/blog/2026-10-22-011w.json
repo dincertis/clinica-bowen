@@ -1,0 +1,26 @@
+{
+  "id": "2026-10-22-011w",
+  "estado": "borrador",
+  "autor": "equipo",
+  "tema": "clinica",
+  "palabras_clave": [
+    "equipo clínica dental"
+  ],
+  "portada": null,
+  "portada_origen": "https://clinicadentalmartibowen.com/wp-content/uploads/2026/10/IMG_1770-scaled.jpeg",
+  "titulo": "El Equipo",
+  "slug": "el-equipo",
+  "entradilla": "Detrás de cada cita está nuestro equipo . Eva, Maria, Horte y Sara, y todos los que forman la clínica, llevamos años trabajando juntos.",
+  "alt_portada": "",
+  "cuerpo": "<p><i>Detrás de cada cita está <strong>nuestro equipo</strong>. Eva, Maria, Horte y Sara, y todos los que forman la clínica, llevamos años trabajando juntos.</i></p>\n<p><i>Muchos pacientes nos dicen que se nota el <strong>buen ambiente</strong>. Es lo que más nos gusta oír, porque creemos que cuando el equipo está a gusto, tú también lo estás.</i></p>\n<p><i>Pasa a saludarnos.</i></p>\n<p>Queremos ser tu dentista en Cardenal Benlloch, Algirós.</p>\n<p><i>#EquipoBowen #ClinicaDentalValencia #DentistaValencia #TratoCercano</i></p>",
+  "revision": null,
+  "publicado": "2026-10-22",
+  "creado": "2026-11-25T20:29:48.021Z",
+  "actualizado": "2026-11-25T20:29:48.021Z",
+  "slugs_anteriores": [],
+  "ruta_antigua": "/1364-2/",
+  "migrado_de": {
+    "wp_id": 1364,
+    "fecha_modificacion": "2026-11-02"
+  }
+}

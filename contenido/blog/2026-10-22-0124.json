@@ -1,0 +1,26 @@
+{
+  "id": "2026-10-22-0124",
+  "estado": "borrador",
+  "autor": "equipo",
+  "tema": "clinica",
+  "palabras_clave": [
+    "escáner dental digital"
+  ],
+  "portada": null,
+  "portada_origen": "https://clinicadentalmartibowen.com/wp-content/uploads/2026/10/6E8A7135_b-scaled.jpg",
+  "titulo": "Adiós a la pasta de los moldes",
+  "slug": "adios-a-la-pasta-de-los-moldes",
+  "entradilla": "Hace cuatro años que las cubetas con pasta pasaron a la historia en nuestra clínica.",
+  "alt_portada": "",
+  "cuerpo": "<p>Hace cuatro años que las cubetas con pasta pasaron a la historia en nuestra clínica.</p>\n<p>Hoy registramos tu boca con un escáner digital, más cómodo para ti y con el que puedes ver tus dientes en 3D en la pantalla.</p>\n<p>Si la pasta era tu peor recuerdo del dentista, pregúntanos en tu próxima visita.</p>\n<p>#OdontologiaDigital #EscanerIntraoral #DentistaValencia #SinPasta</p>",
+  "revision": null,
+  "publicado": "2026-10-22",
+  "creado": "2026-11-25T20:29:48.021Z",
+  "actualizado": "2026-11-25T20:29:48.021Z",
+  "slugs_anteriores": [],
+  "ruta_antigua": "/adios-a-la-pasta-de-los-moldes/",
+  "migrado_de": {
+    "wp_id": 1372,
+    "fecha_modificacion": "2026-11-02"
+  }
+}

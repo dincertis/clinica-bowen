@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Editor del blog · Clínica Dental Bowen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/quill@2.0.3/dist/quill.snow.css">
+  <link rel="stylesheet" href="editor.css">
+</head>
+<body>
+  <header class="barra">
+    <strong>Clínica Dental Bowen · Blog</strong>
+    <a href="/blog/" target="_blank" rel="noopener">Ver el blog ↗</a>
+  </header>
+
+  <div class="cuerpo">
+    <aside class="lateral">
+      <button type="button" class="boton" id="nuevo">+ Nuevo artículo</button>
+      <ul id="lista" aria-label="Artículos"></ul>
+    </aside>
+
+    <main class="ficha" id="ficha" hidden>
+      <p class="estado" id="estado"></p>
+      <div class="fila">
+        <label>Tema
+          <select id="tema">
+            <option value="salud">Salud oral</option>
+            <option value="prevencion">Prevención e higiene</option>
+            <option value="implantes">Implantes</option>
+            <option value="periodoncia">Encías y periodoncia</option>
+            <option value="endodoncia">Endodoncia</option>
+            <option value="ortodoncia">Ortodoncia e Invisalign</option>
+            <option value="odontopediatria">Odontopediatría</option>
+            <option value="sedacion">Sedación</option>
+            <option value="clinica">La clínica</option>
+          </select>
+        </label>
+        <label>Autor
+          <select id="autor">
+            <option value="eva">Eva Martí Bowen</option>
+            <option value="fernando">Fernando Sánchez García</option>
+            <option value="equipo">Equipo Bowen</option>
+          </select>
+        </label>
+      </div>
+      <label>Palabras clave <small>separadas por comas; la primera es la principal</small>
+        <input id="palabras" type="text" placeholder="encías que sangran, gingivitis">
+      </label>
+
+      <details class="generar" id="generar">
+        <summary>✦ Generar borrador con Claude</summary>
+        <label>Notas para Claude <small>opcional: datos, enfoque, fuentes. Lo que pongas aquí lo usará sin marcarlo.</small>
+          <textarea id="notas" rows="3"></textarea>
+        </label>
+        <button type="button" class="boton boton--verde" id="boton-generar">Generar borrador</button>
+        <small>Rellena título, entradilla y texto. Tarda en torno a un minuto.</small>
+      </details>
+
+      <label>Título <small id="cuenta-titulo"></small>
+        <input id="titulo" type="text">
+      </label>
+      <label>Dirección <small>…/blog/<span id="prefijo"></span></small>
+        <input id="slug" type="text">
+      </label>
+      <label>Entradilla <small id="cuenta-entradilla"></small>
+        <textarea id="entradilla" rows="3"></textarea>
+      </label>
+
+      <div class="portada">
+        <span class="etiqueta">Foto de portada</span>
+        <div class="portada__fila">
+          <img id="portada-img" alt="" hidden>
+          <div>
+            <button type="button" class="boton boton--linea" id="boton-portada">Elegir foto</button>
+            <p id="portada-credito"></p>
+          </div>
+        </div>
+        <label>Texto alternativo de la portada <small>describe la foto</small>
+          <input id="alt" type="text">
+        </label>
+      </div>
+
+      <span class="etiqueta">Texto</span>
+      <div id="texto"></div>
+
+      <section class="seo" aria-label="Comprobaciones">
+        <span class="etiqueta">Comprobación SEO</span>
+        <ul id="seo"></ul>
+        <span class="etiqueta">Antes de publicar</span>
+        <ul id="errores" class="errores"></ul>
+      </section>
+    </main>
+
+    <p class="vacio" id="vacio">Elige un artículo de la lista o crea uno nuevo.</p>
+  </div>
+
+  <footer class="pie" id="pie" hidden>
+    <p id="aviso" role="status" aria-live="polite"></p>
+    <div class="acciones">
+      <button type="button" class="boton boton--linea" id="borrar">Borrar</button>
+      <button type="button" class="boton boton--linea" id="despublicar">Despublicar</button>
+      <button type="button" class="boton boton--linea" id="guardar">Guardar borrador</button>
+      <button type="button" class="boton boton--linea" id="previa">Vista previa</button>
+      <button type="button" class="boton boton--linea" id="pedir">Pedir revisión</button>
+      <button type="button" class="boton boton--verde" id="aprobar">Aprobar texto</button>
+      <button type="button" class="boton" id="publicar">Publicar</button>
+    </div>
+  </footer>
+
+  <dialog id="imagen">
+    <form method="dialog" class="imagen__cabecera">
+      <strong id="imagen-titulo">Elegir foto</strong>
+      <button class="boton boton--linea" value="cerrar">Cerrar</button>
+    </form>
+    <p><label class="boton" for="archivo">Subir foto propia</label>
+      <input id="archivo" type="file" accept="image/*" hidden></p>
+    <form id="unsplash-buscar" class="imagen__buscar">
+      <input id="unsplash-q" type="search" placeholder="Buscar en Unsplash (mejor en inglés: dentist smile)">
+      <button class="boton boton--linea">Buscar</button>
+    </form>
+    <div id="unsplash-resultados" class="imagen__rejilla"></div>
+  </dialog>
+
+  <script src="https://cdn.jsdelivr.net/npm/quill@2.0.3/dist/quill.js"></script>
+  <script type="module" src="editor.js"></script>
+</body>
+</html>

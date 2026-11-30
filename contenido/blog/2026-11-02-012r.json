@@ -1,0 +1,26 @@
+{
+  "id": "2026-11-02-012r",
+  "estado": "borrador",
+  "autor": "equipo",
+  "tema": "salud",
+  "palabras_clave": [
+    "segunda opinión dental"
+  ],
+  "portada": null,
+  "portada_origen": "https://clinicadentalmartibowen.com/wp-content/uploads/2026/11/6E8A7001_b-1.jpg",
+  "titulo": "Segunda opinión",
+  "slug": "segunda-opinion",
+  "entradilla": "¿Te han propuesto un tratamiento largo o importante y te ha quedado alguna duda? Pedir una segunda opinión es habitual y es un derecho de todo paciente.",
+  "alt_portada": "",
+  "cuerpo": "<p><p><i>¿Te han propuesto un tratamiento largo o importante y te ha quedado alguna duda? Pedir una segunda opinión es habitual y es un derecho de todo paciente.</i></p>\n<p><i>En la clínica te escuchamos, estudiamos tu caso con las pruebas que hagan falta y te decimos con sinceridad lo que vemos. A veces confirmamos lo que ya te propusieron y a veces planteamos otra alternativa. Tú decides con toda la información.</i></p>\n<p><i>Para pedir cita de valoración, llama al 963 612 545 o escríbenos por mensaje privado.</i></p>\n<p><i>#SegundaOpinion #DentistaValencia #SaludBucodental #ClinicaDentalValencia</i></p>",
+  "revision": null,
+  "publicado": "2026-11-02",
+  "creado": "2026-11-25T20:29:48.021Z",
+  "actualizado": "2026-11-25T20:29:48.021Z",
+  "slugs_anteriores": [],
+  "ruta_antigua": "/segunda-opinion/",
+  "migrado_de": {
+    "wp_id": 1395,
+    "fecha_modificacion": "2026-11-02"
+  }
+}
