@@ -1,0 +1,6 @@
+# BEGIN bloqueo-indexacion-pruebas
+# Web en pruebas: que ningún buscador la indexe. Se quita con herramientas/indexacion.mjs (ver README).
+<IfModule mod_headers.c>
+  Header always set X-Robots-Tag "noindex, nofollow"
+</IfModule>
+# END bloqueo-indexacion-pruebas

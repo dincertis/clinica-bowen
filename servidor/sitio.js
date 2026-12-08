@@ -3,6 +3,7 @@
 import { DOMINIO, TEMAS } from "./config.js";
 import { textoPlano, minutosLectura } from "./texto.js";
 import { limpiarHtml } from "./limpiar.js";
+import { robotsTxt } from "./indexacion.js";
 import { renderArticulo, renderListado, urlArticulo, urlBlog } from "./plantillas.js";
 
 const PAGINAS_FIJAS = ["/", "/eva-marti-bowen.html", "/aviso-legal.html", "/privacidad.html", "/cookies.html"];
@@ -48,7 +49,7 @@ export function generarSitio(articulos) {
   archivos.push({ ruta: "web/blog/index.html", contenido: renderListado(publicados) });
   archivos.push({ ruta: "web/blog/indice.json", contenido: JSON.stringify(indice(publicados)) + "\n" });
   archivos.push({ ruta: "web/sitemap.xml", contenido: sitemap(publicados) });
-  archivos.push({ ruta: "web/robots.txt", contenido: `User-agent: *\nAllow: /\nDisallow: /admin/\n\nSitemap: ${DOMINIO}/sitemap.xml\n` });
+  archivos.push({ ruta: "web/robots.txt", contenido: robotsTxt() });
   archivos.push({ ruta: "web/_redirects", contenido: redirecciones(publicados) });
   return archivos;
 }

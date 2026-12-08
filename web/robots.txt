@@ -1,5 +1,3 @@
+# Web en pruebas: no indexar. Ver «Día del lanzamiento» en el README.
 User-agent: *
-Allow: /
-Disallow: /admin/
-
-Sitemap: https://clinicadentalmartibowen.com/sitemap.xml
+Disallow: /
