@@ -92,3 +92,27 @@ test("lista y vista previa", async () => {
   assert.equal((await listarArticulos(repo)).length, 1);
   assert.match(await vistaPrevia(repo, base({ slug: "x" })), /<h1>Encías que sangran/);
 });
+
+test("indexación: en pruebas todo bloqueado; al lanzar se quita sin dejar rastro", async () => {
+  const { INDEXAR } = await import("../servidor/config.js");
+  const { robotsTxt, metaRobots, ajustarPagina, ajustarHtaccess } = await import("../servidor/indexacion.js");
+  assert.equal(INDEXAR, false, "mientras la web esté en pruebas INDEXAR debe ser false");
+  const robots = generarSitio([]).find((a) => a.ruta === "web/robots.txt").contenido;
+  assert.match(robots, /Disallow: \/\n/);
+  assert.ok(!/Sitemap:/i.test(robots), "en pruebas no se anuncia el sitemap");
+  assert.ok(generarSitio([]).find((a) => a.ruta === "web/blog/index.html").contenido.includes('content="noindex, nofollow"'));
+  assert.match(robotsTxt(true), /Allow: \/\n[\s\S]*Sitemap: https:\/\/clinicadentalmartibowen\.com\/sitemap\.xml/);
+  assert.equal(metaRobots(true), "");
+
+  const original = '<!DOCTYPE html><html><head><meta charset="utf-8"><title>x</title><meta name="robots" content="noindex"></head></html>';
+  const bloqueada = ajustarPagina(original, false);
+  assert.ok(bloqueada.includes('content="noindex, nofollow"'));
+  assert.equal(ajustarPagina(bloqueada, false), bloqueada, "aplicar dos veces no duplica");
+  assert.equal(ajustarPagina(bloqueada, true), original, "al lanzar se quita y se respeta el noindex propio");
+
+  const reglas = "RewriteEngine On\n";
+  const conBloque = ajustarHtaccess(reglas, false);
+  assert.match(conBloque, /X-Robots-Tag "noindex, nofollow"/);
+  assert.equal(ajustarHtaccess(conBloque, false), conBloque);
+  assert.equal(ajustarHtaccess(conBloque, true), reglas);
+});

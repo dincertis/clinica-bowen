@@ -2,6 +2,7 @@
 // con rutas absolutas porque los artículos viven en /blog/<slug>/.
 import { DOMINIO, TEMAS, AUTORES, CLINICA } from "./config.js";
 import { escapar, minutosLectura } from "./texto.js";
+import { metaRobots } from "./indexacion.js";
 
 const MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
 
@@ -23,7 +24,7 @@ function cabeza({ titulo, descripcion, canonica, imagen, tipo, extra = "" }) {
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#ffffff">
+  <meta name="theme-color" content="#ffffff">${metaRobots() ? `\n  ${metaRobots()}` : ""}
   <title>${escapar(titulo)}</title>
   <meta name="description" content="${escapar(descripcion)}">
   <link rel="canonical" href="${DOMINIO}${canonica}">

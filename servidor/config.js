@@ -1,6 +1,12 @@
 // Datos fijos del blog de la Clínica Dental Martí Bowen. Los temas y autores se amplían aquí.
 // DOMINIO: cámbialo al definitivo cuando se decida el alojamiento.
 export const DOMINIO = "https://clinicadentalmartibowen.com";
+
+// INDEXAR: interruptor único del bloqueo a buscadores (ver «Día del lanzamiento» en el README).
+// false mientras la web está en pruebas (nueva.clinicadentalmartibowen.com): todas las páginas llevan
+// meta robots noindex,nofollow, robots.txt bloquea todo y no anuncia el sitemap, y .htaccess envía
+// la cabecera X-Robots-Tag. Para lanzar: ponlo a true y ejecuta `node herramientas/indexacion.mjs`.
+export const INDEXAR = false;
 export const CLINICA = {
   nombre: "Clínica Dental Martí Bowen",
   direccion: "Av. Cardenal Benlloch, 20, bajo izda. · 46021 Valencia",
