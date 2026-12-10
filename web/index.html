@@ -154,6 +154,22 @@ nav a{white-space:nowrap}
 @media (hover:hover) and (pointer:fine){.adc:hover img{transform:scale(1.04)}}
 @media (prefers-reduced-motion:reduce){.hbox>*{animation:none}.rvi.in img{animation:none}.adc:hover img{transform:none}}
 
+/* destacado bajo el hero: implantología avanzada (foto con caption encima, todo el bloque enlaza) */
+section.feat{padding:56px 0 0;background:#fff}
+.featc{position:relative;display:block;overflow:hidden;border-radius:6px;min-height:clamp(380px,44vw,540px);color:#fff;text-decoration:none;background:#2f2c28;box-shadow:0 0 0 1px #3a363112,0 1px 2px #3a36310a}
+.featc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:38% center;transition:transform 700ms var(--ease-out)}
+.featc:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(0deg,#1f1c19eb 0%,#1f1c19b8 28%,#1f1c1940 50%,#1f1c1900 64%)}
+.featc .t{position:absolute;z-index:2;left:clamp(22px,4vw,48px);right:clamp(22px,4vw,48px);bottom:clamp(22px,3.4vw,38px);max-width:820px}
+.featc .eyebrow{color:#e3c29d;margin-bottom:10px}
+.featc h2{color:#fff;margin:0 0 10px;font-size:clamp(1.6rem,2.6vw,2.1rem)}
+.featc p{margin:0 0 14px;color:#eee7dc;font-size:1rem;line-height:1.55;max-width:720px}
+.featc .more{display:inline-block;font-weight:600;color:#fff;border-bottom:1px solid #e3c29d;padding-bottom:2px}
+@media (hover:hover) and (pointer:fine){.featc:hover img{transform:scale(1.03)}.featc:hover .more{color:#e3c29d}}
+.featc:active{transform:scale(.99);transition:transform 100ms}
+.featc:focus-visible{outline:2px solid #8a7352;outline-offset:3px}
+@media(max-width:820px){section.feat{padding:36px 0 0}.featc{min-height:0;display:flex;flex-direction:column}.featc img{position:relative;height:240px;object-position:30% center}.featc:before{display:none}.featc .t{position:relative;left:auto;bottom:auto;max-width:none;padding:22px 22px 26px}}
+@media (prefers-reduced-motion:reduce){.featc img,.featc:active{transition:none;transform:none}}
+
 /* banda de sociedades */
 section.soc{background:#3f3c36;color:#f3eee7;padding:56px 0;text-align:center}
 .soc h2{color:#fff;margin:0 0 12px}
@@ -199,6 +215,18 @@ footer .row>div:first-child{flex:1 1 420px;max-width:620px}
   <p>Diagnóstico digital, tratamientos explicados con claridad y un equipo que te acompaña en cada paso.</p>
   <div class="cta"><a class="btn" href="#cita">Pedir primera visita</a><a class="btn ghost" href="tel:+34963612545">Llamar 96 361 25 45</a></div></div>
 </div><button class="hpause" type="button" aria-pressed="false" aria-label="Pausar el pase de imágenes" hidden><svg class="i-pause" viewBox="0 0 14 14" aria-hidden="true"><rect x="2" y="1" width="3.5" height="12" rx="1"/><rect x="8.5" y="1" width="3.5" height="12" rx="1"/></svg><svg class="i-play" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9.5-5.5z"/></svg></button></div>
+
+<section id="implantologia" class="feat"><div class="wrap">
+  <a class="featc" href="implantologia-avanzada.html">
+    <img src="img/implantologia-destacado.webp" alt="Cirugía de implantes en la clínica: dos profesionales con lupas de aumento y, en primer plano, el instrumental de implantes" width="1584" height="672" loading="lazy" decoding="async">
+    <div class="t">
+      <div class="eyebrow">Implantología avanzada</div>
+      <h2>Reponer dientes con implantes, con cada paso planificado</h2>
+      <p>Cirugía guiada, carga inmediata cuando el caso lo permite y regeneración ósea cuando falta hueso. Al frente, la Dra. Eva Martí Bowen, máster en Cirugía e Implantología Oral <span style="white-space:nowrap">(col. 46/2703)</span>.</p>
+      <span class="more">Conocer el tratamiento →</span>
+    </div>
+  </a>
+</div></section>
 
 <section id="avanzados" class="adv"><div class="wrap">
   <div class="eyebrow">Tratamientos avanzados</div>
