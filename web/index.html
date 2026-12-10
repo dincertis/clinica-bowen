@@ -48,6 +48,15 @@ h2{font-size:clamp(1.6rem,3.5vw,2.3rem);line-height:1.2;margin:0 0 10px;color:va
 .person{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;text-align:center}
 .person .ph{width:92px;height:92px;border-radius:50%;margin:0 auto 10px;background:#f1e6d8;display:grid;place-items:center;color:var(--green);font-size:1.6rem}
 .person b{display:block;color:var(--brand)}.person span{font-size:.9rem;color:#6a645c}.person .col{display:block;font-size:.8rem;margin-top:2px}
+.person{position:relative}.pbtn{all:unset;display:block;cursor:pointer;width:100%;border-radius:12px}.pbtn:focus-visible{outline:2px solid #a46d3a;outline-offset:4px}.person .vp{display:block;color:#a46d3a;font-weight:600;margin-top:6px;text-decoration:none;font-size:.9rem}
+.pop{position:absolute;left:50%;top:-8px;transform:translate(-50%,8px);width:300px;max-width:90vw;background:#fff;border:1px solid #e6dfd5;border-radius:14px;box-shadow:0 18px 40px rgba(40,30,20,.18);padding:16px 18px;text-align:left;z-index:30;opacity:0;visibility:hidden;transition:opacity .18s ease,transform .18s ease,visibility 0s .18s}
+.person:hover .pop,.person:focus-within .pop,.person.open .pop{opacity:1;visibility:visible;transform:translate(-50%,0);transition:opacity .18s ease,transform .18s ease}
+.person.closed .pop{opacity:0!important;visibility:hidden!important}
+.pop .ph2{display:flex;gap:12px;align-items:center;margin-bottom:10px}.pop .ph2 img{width:58px;height:58px;margin:0;border-width:2px}.pop .ph2 b{font-size:1rem}.pop .ph2 span{font-size:.82rem}
+.pop ul{margin:0;padding-left:18px;font-size:.88rem;color:#3a3631;line-height:1.45}.pop li{margin:3px 0}.pop small{display:block;margin-top:8px;color:#6a645c;font-size:.78rem}.pop .pv{display:inline-block;margin-top:8px;color:#a46d3a;font-weight:600;font-size:.85rem;text-decoration:none}
+@media(prefers-reduced-motion:reduce){.pop{transition:none!important}}
+@media(max-width:700px){.pop{position:fixed;left:12px;right:12px;bottom:12px;top:auto;width:auto;max-width:none;transform:translateY(12px)}.person:hover .pop,.person:focus-within .pop,.person.open .pop{transform:none}.person:not(.open) .pop{opacity:0;visibility:hidden}}
+
 .steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
 .step{counter-increment:s}.step:before{content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--green);color:#fff;font-weight:700;margin-bottom:10px}
 .step h3{margin:0 0 4px;color:var(--brand);font-size:1.05rem}.step p{margin:0;color:#6a645c;font-size:.95rem}
@@ -169,6 +178,12 @@ section.feat{padding:56px 0 0;background:#fff}
 .featc:focus-visible{outline:2px solid #8a7352;outline-offset:3px}
 @media(max-width:820px){section.feat{padding:36px 0 0}.featc{min-height:0;display:flex;flex-direction:column}.featc img{position:relative;height:240px;object-position:30% center}.featc:before{display:none}.featc .t{position:relative;left:auto;bottom:auto;max-width:none;padding:22px 22px 26px}}
 @media (prefers-reduced-motion:reduce){.featc img,.featc:active{transition:none;transform:none}}
+/* Destacado a todo el ancho, pegado al hero y a la sección siguiente */
+section.feat{padding:0;background:none}
+section.feat>.wrap{max-width:none;padding:0}
+.featc{border-radius:0;box-shadow:none}
+@media(min-width:821px){.featc{min-height:clamp(420px,46vw,620px)}.featc .t{left:max(20px,calc((100% - 1100px)/2 + 20px));right:max(20px,calc((100% - 1100px)/2 + 20px));bottom:clamp(28px,4vw,56px)}}
+@media(max-width:820px){.featc .t{right:auto;padding:22px 20px 28px}.featc img{height:clamp(240px,62vw,360px)}}
 
 /* banda de sociedades */
 section.soc{background:#3f3c36;color:#f3eee7;padding:56px 0;text-align:center}
@@ -279,27 +294,27 @@ footer .row>div:first-child{flex:1 1 420px;max-width:620px}
     <h2>Personas que te explican, no que te asustan</h2>
     <p class="lead">Una clínica del barrio con un equipo estable que sigue formándose. Dirigido por la Dra. Eva Martí Bowen, que ejerce la odontología desde 2001. <a href="eva-marti-bowen.html" style="color:#a46d3a;font-weight:600">Conoce su trayectoria →</a></p>
     <div class="team">
-      <a class="person" href="eva-marti-bowen.html" style="text-decoration:none;color:inherit;border-color:#a46d3a"><img src="img/EVA.jpg" alt="Eva Martí Bowen" loading="lazy"><b>Eva Martí Bowen</b><span>Dirección · Odontología</span><span class="col">Col. 46/2703</span><span style="display:block;color:#a46d3a;font-weight:600;margin-top:6px">Ver perfil →</span></a>
-      <div class="person"><img src="img/Alvaro-Villanueva-Castellote-Bowen.jpg" alt="Álvaro Villanueva Castellote" loading="lazy"><b>Álvaro Villanueva Castellote</b><span>Endodoncia</span><span class="col">Col. 46/4560</span></div>
-      <div class="person"><img src="img/fernando-sanchez-garcia.jpg" alt="Fernando Sánchez García" loading="lazy"><b>Fernando Sánchez García</b><span>Anestesiología y Reanimación</span><span class="col">Col. 46/18050</span></div>
-      <div class="person"><img src="img/Hortensia-segura-Alabau.jpg" alt="Hortensia Segura Alabau" loading="lazy"><b>Hortensia Segura Alabau</b><span>Higienista dental · ortodoncia</span><span class="col">Col. 46/3347</span></div>
-      <div class="person"><img src="img/Maria-Garcia-Obeso-Bowen.jpg" alt="María García Obeso" loading="lazy"><b>María García Obeso</b><span>Odontóloga · ortodoncia</span><span class="col">Col. 46/2985</span></div>
-      <div class="person"><img src="img/Maria-Gil-Bowen.jpg" alt="María Gil Ruiz" loading="lazy"><b>María Gil Ruiz</b><span>Higienista dental · periodoncia</span><span class="col">Col. 46/127</span></div>
-      <div class="person"><img src="img/Sara-Domingo-Peris-Bowen-1.jpg" alt="Sara Domingo Peris" loading="lazy"><b>Sara Domingo Peris</b><span>Higienista dental · periodoncia</span><span class="col">Col. 46/1078</span></div>
+      <div class="person" style="border-color:#a46d3a"><button type="button" class="pbtn" aria-expanded="false" aria-controls="pop-eva"><img src="img/EVA.jpg" alt="" loading="lazy"><b>Eva Martí Bowen</b><span>Dirección · Odontología</span><span class="col">Col. 46/2703</span></button><a class="vp" href="eva-marti-bowen.html">Ver perfil →</a><div class="pop" id="pop-eva" role="region" aria-label="Titulación de Dra. Eva Martí Bowen"><div class="ph2"><img src="img/EVA.jpg" alt="" loading="lazy"><div><b>Dra. Eva Martí Bowen</b><span>Dirección · Odontología</span></div></div><ul><li>Doctora en Odontología por la Universitat de València.</li><li>Máster en Cirugía e Implantología Oral.</li><li>Desde 2001 en odontología general, periodoncia y cirugía dental.</li></ul><small>Nº de colegiado 46/2703</small><a class="pv" href="eva-marti-bowen.html">Ver perfil completo →</a></div></div>
+      <div class="person"><button type="button" class="pbtn" aria-expanded="false" aria-controls="pop-alvaro"><img src="img/Alvaro-Villanueva-Castellote-Bowen.jpg" alt="" loading="lazy"><b>Álvaro Villanueva Castellote</b><span>Endodoncia</span><span class="col">Col. 46/4560</span></button><div class="pop" id="pop-alvaro" role="region" aria-label="Titulación de Dr. Álvaro Villanueva Castellote"><div class="ph2"><img src="img/Alvaro-Villanueva-Castellote-Bowen.jpg" alt="" loading="lazy"><div><b>Dr. Álvaro Villanueva Castellote</b><span>Endodoncia</span></div></div><ul><li>Doctor en Odontología.</li><li>Máster en Endodoncia y formación en microcirugía endodóntica.</li><li>Endodoncista de la clínica desde 2017.</li></ul><small>Nº de colegiado 46/4560</small></div></div>
+      <div class="person"><button type="button" class="pbtn" aria-expanded="false" aria-controls="pop-fernando"><img src="img/fernando-sanchez-garcia.jpg" alt="" loading="lazy"><b>Fernando Sánchez García</b><span>Anestesiología y Reanimación</span><span class="col">Col. 46/18050</span></button><div class="pop" id="pop-fernando" role="region" aria-label="Titulación de Dr. Fernando Sánchez García"><div class="ph2"><img src="img/fernando-sanchez-garcia.jpg" alt="" loading="lazy"><div><b>Dr. Fernando Sánchez García</b><span>Anestesiología y Reanimación</span></div></div><ul><li>Doctor en Medicina y Cirugía.</li><li>Especialista en Anestesiología y Reanimación.</li><li>Se ocupa de la sedación en la cirugía dental.</li></ul><small>Nº de colegiado 46/18050</small></div></div>
+      <div class="person"><button type="button" class="pbtn" aria-expanded="false" aria-controls="pop-hortensia"><img src="img/Hortensia-segura-Alabau.jpg" alt="" loading="lazy"><b>Hortensia Segura Alabau</b><span>Higienista dental · ortodoncia</span><span class="col">Col. 46/3347</span></button><div class="pop" id="pop-hortensia" role="region" aria-label="Titulación de Hortensia Segura Alabau"><div class="ph2"><img src="img/Hortensia-segura-Alabau.jpg" alt="" loading="lazy"><div><b>Hortensia Segura Alabau</b><span>Higienista dental · ortodoncia</span></div></div><ul><li>Técnico superior en Higiene Bucodental.</li><li>Técnico en Cuidados Auxiliares de Enfermería.</li></ul><small>Nº de colegiado 46/3347</small></div></div>
+      <div class="person"><button type="button" class="pbtn" aria-expanded="false" aria-controls="pop-mgarcia"><img src="img/Maria-Garcia-Obeso-Bowen.jpg" alt="" loading="lazy"><b>María García Obeso</b><span>Odontóloga · ortodoncia</span><span class="col">Col. 46/2985</span></button><div class="pop" id="pop-mgarcia" role="region" aria-label="Titulación de María García Obeso"><div class="ph2"><img src="img/Maria-Garcia-Obeso-Bowen.jpg" alt="" loading="lazy"><div><b>María García Obeso</b><span>Odontóloga · ortodoncia</span></div></div><ul><li>Licenciada en Odontología (Universidad Alfonso X el Sabio, 2002).</li><li>Máster en Ortodoncia y formación en el sistema Invisalign.</li><li>Ortodoncista desde 2002.</li></ul><small>Nº de colegiado 46/2985</small></div></div>
+      <div class="person"><button type="button" class="pbtn" aria-expanded="false" aria-controls="pop-mgil"><img src="img/Maria-Gil-Bowen.jpg" alt="" loading="lazy"><b>María Gil Ruiz</b><span>Higienista dental · periodoncia</span><span class="col">Col. 46/127</span></button><div class="pop" id="pop-mgil" role="region" aria-label="Titulación de María Gil Ruiz"><div class="ph2"><img src="img/Maria-Gil-Bowen.jpg" alt="" loading="lazy"><div><b>María Gil Ruiz</b><span>Higienista dental · periodoncia</span></div></div><ul><li>Higienista dental; trabaja con la Dra. Martí Bowen desde 2003.</li><li>También asiste en cirugía oral y ortodoncia.</li><li>Formación en cirugía e implantología para higienistas.</li></ul><small>Nº de colegiado 46/127</small></div></div>
+      <div class="person"><button type="button" class="pbtn" aria-expanded="false" aria-controls="pop-sara"><img src="img/Sara-Domingo-Peris-Bowen-1.jpg" alt="" loading="lazy"><b>Sara Domingo Peris</b><span>Higienista dental · periodoncia</span><span class="col">Col. 46/1078</span></button><div class="pop" id="pop-sara" role="region" aria-label="Titulación de Sara Domingo Peris"><div class="ph2"><img src="img/Sara-Domingo-Peris-Bowen-1.jpg" alt="" loading="lazy"><div><b>Sara Domingo Peris</b><span>Higienista dental · periodoncia</span></div></div><ul><li>Técnico superior en Higiene Bucodental.</li><li>Técnico en Cuidados Auxiliares de Enfermería.</li><li>Formación en escáner intraoral y en cirugía e implantología para higienistas.</li></ul><small>Nº de colegiado 46/1078</small></div></div>
     </div>
 </div></section>
 
 <section id="calidad" class="soc"><div class="wrap">
   <h2>Compromiso Bowen con la calidad</h2>
-  <p class="lead">Colaboramos estrechamente con las principales sociedades y organizaciones del sector para elevar, día a día, la calidad del servicio que ofrecemos en la clínica.</p>
+  <p class="lead">Somos socios de estas sociedades científicas y organizaciones del sector, que nos ayudan a mantener nuestra formación al día.</p>
   <ul class="socs">
 <li><a href="https://dentalq.es/sobre-dentalquality/" target="_blank" rel="noopener noreferrer" aria-label="Dental Quality (se abre en una pestaña nueva)"><img src="img/logos/Q-dental.png" alt="Dental Quality" width="187" height="170" loading="lazy" style="width:56px;height:auto"></a></li>
-<li><a href="https://www.sedo.es/" target="_blank" rel="noopener noreferrer" aria-label="SEDO · Sociedad Española de Ortodoncia (se abre en una pestaña nueva)"><img src="img/logos/sedo.png" alt="SEDO · Sociedad Española de Ortodoncia" width="370" height="90" loading="lazy" style="width:120px;height:auto"></a></li>
+<!-- Pendiente de confirmar que la clínica es socia: <li><a href="https://www.sedo.es/" target="_blank" rel="noopener noreferrer" aria-label="SEDO · Sociedad Española de Ortodoncia (se abre en una pestaña nueva)"><img src="img/logos/sedo.png" alt="SEDO · Sociedad Española de Ortodoncia" width="370" height="90" loading="lazy" style="width:120px;height:auto"></a></li> -->
 <li><a href="https://www.iti.org/" target="_blank" rel="noopener noreferrer" aria-label="ITI · International Team for Implantology (se abre en una pestaña nueva)"><img src="img/logos/iti.png" alt="ITI · International Team for Implantology" width="173" height="172" loading="lazy" style="width:52px;height:auto"></a></li>
 <li><a href="https://www.sepes.org/" target="_blank" rel="noopener noreferrer" aria-label="SEPES · Sociedad Española de Prótesis Estomatológica y Estética (se abre en una pestaña nueva)"><img src="img/logos/sepes.png" alt="SEPES · Sociedad Española de Prótesis Estomatológica y Estética" width="379" height="127" loading="lazy" style="width:130px;height:auto"></a></li>
 <li><a href="https://sepa.es/" target="_blank" rel="noopener noreferrer" aria-label="SEPA · Sociedad Española de Periodoncia y Osteointegración (se abre en una pestaña nueva)"><img src="img/logos/sepa.png" alt="SEPA · Sociedad Española de Periodoncia y Osteointegración" width="365" height="154" loading="lazy" style="width:112px;height:auto"></a></li>
 <li><a href="https://secibonline.com/" target="_blank" rel="noopener noreferrer" aria-label="SECIB · Sociedad Española de Cirugía Bucal (se abre en una pestaña nueva)"><img src="img/logos/secib-2.png" alt="SECIB · Sociedad Española de Cirugía Bucal" width="396" height="120" loading="lazy" style="width:130px;height:auto"></a></li>
-<li><a href="https://www.aede.info/" target="_blank" rel="noopener noreferrer" aria-label="AEDE · Asociación Española de Endodoncia (se abre en una pestaña nueva)"><img src="img/logos/aede.png" alt="AEDE · Asociación Española de Endodoncia" width="397" height="41" loading="lazy" style="width:170px;height:auto"></a></li>
+<!-- Pendiente de confirmar que la clínica es socia: <li><a href="https://www.aede.info/" target="_blank" rel="noopener noreferrer" aria-label="AEDE · Asociación Española de Endodoncia (se abre en una pestaña nueva)"><img src="img/logos/aede.png" alt="AEDE · Asociación Española de Endodoncia" width="397" height="41" loading="lazy" style="width:170px;height:auto"></a></li> -->
   </ul>
 </div></section>
 <section id="primera-visita" class="alt"><div class="wrap">
@@ -390,6 +405,17 @@ if(document.readyState==='complete')setTimeout(cargar,1500);else addEventListene
 document.addEventListener('visibilitychange',function(){document.hidden?parar():arrancar()});
 if(btn)btn.addEventListener('click',function(){pausado=!pausado;btn.setAttribute('aria-pressed',pausado);
   btn.setAttribute('aria-label',pausado?'Reanudar el pase de imágenes':'Pausar el pase de imágenes');pausado?parar():arrancar()});
+})();
+</script>
+<script>
+(function(){var ps=[].slice.call(document.querySelectorAll('.team .person'));
+function close(p){p.classList.remove('open');p.querySelector('.pbtn').setAttribute('aria-expanded','false')}
+ps.forEach(function(p){var b=p.querySelector('.pbtn');
+b.addEventListener('click',function(e){var o=!p.classList.contains('open');ps.forEach(close);p.classList.remove('closed');if(o){p.classList.add('open');b.setAttribute('aria-expanded','true')}else{p.classList.add('closed');b.blur()}});
+p.addEventListener('mouseleave',function(){p.classList.remove('closed')});
+p.addEventListener('focusout',function(e){if(!p.contains(e.relatedTarget)){close(p);p.classList.remove('closed')}})});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){ps.forEach(function(p){if(p.classList.contains('open')||p.contains(document.activeElement)){close(p);p.classList.add('closed')}})}});
+document.addEventListener('click',function(e){ps.forEach(function(p){if(!p.contains(e.target))close(p)})});
 })();
 </script>
 </body>
