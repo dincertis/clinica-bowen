@@ -47,7 +47,7 @@ h2{font-size:clamp(1.6rem,3.5vw,2.3rem);line-height:1.2;margin:0 0 10px;color:va
 .team{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:10px}
 .person{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;text-align:center}
 .person .ph{width:92px;height:92px;border-radius:50%;margin:0 auto 10px;background:#f1e6d8;display:grid;place-items:center;color:var(--green);font-size:1.6rem}
-.person b{display:block;color:var(--brand)}.person span{font-size:.9rem;color:#6a645c}
+.person b{display:block;color:var(--brand)}.person span{font-size:.9rem;color:#6a645c}.person .col{display:block;font-size:.8rem;margin-top:2px}
 .steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
 .step{counter-increment:s}.step:before{content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--green);color:#fff;font-weight:700;margin-bottom:10px}
 .step h3{margin:0 0 4px;color:var(--brand);font-size:1.05rem}.step p{margin:0;color:#6a645c;font-size:.95rem}
@@ -231,7 +231,7 @@ footer .row>div:first-child{flex:1 1 420px;max-width:620px}
 <section id="avanzados" class="adv"><div class="wrap">
   <div class="eyebrow">Tratamientos avanzados</div>
   <h2>Lo que nos distingue: odontología de alta precisión</h2>
-  <p class="lead">Técnicas avanzadas pensadas para resultados más predecibles y una recuperación más cómoda.</p>
+  <p class="lead">Técnicas avanzadas que nos ayudan a planificar cada caso con detalle y a cuidar tu recuperación.</p>
   <div class="advgrid">
     <a class="adc" href="implantologia-avanzada.html"><img src="img/n-implantologia-avanzada.jpg" alt="Implantología avanzada" loading="lazy"><div class="t"><h3>Implantología avanzada</h3><ul><li>Carga inmediata</li><li>Cirugía guiada</li><li>Regeneración ósea guiada horizontal y vertical</li></ul><span class="more">Ver más →</span></div></a>
     <a class="adc" href="periodoncia-avanzada.html"><img src="img/n-periodoncia-avanzada.jpg" alt="Periodoncia avanzada" loading="lazy"><div class="t"><h3>Periodoncia avanzada</h3><ul><li>Cirugía mucogingival</li><li>Regeneración con plasma rico en plaquetas</li></ul><span class="more">Ver más →</span></div></a>
@@ -249,12 +249,12 @@ footer .row>div:first-child{flex:1 1 420px;max-width:620px}
   <div class="cards">
     <div class="card sv"><img src="img/n-odontologia-general.jpg" alt="Odontología general" loading="lazy"><div class="t"><h3>Odontología general</h3><p>Revisiones, empastes y prevención para mantener tu salud bucal al día.</p></div></div>
     <div class="card sv"><img src="img/n-higiene-estetica.jpg" alt="Higiene y estética dental" loading="lazy"><div class="t"><h3>Higiene y estética dental</h3><p>Limpiezas profesionales y tratamientos para cuidar el aspecto de tu sonrisa.</p></div></div>
-    <div class="card sv"><img src="img/n-implantes.jpg" alt="Implantes" loading="lazy"><div class="t"><h3>Implantes</h3><p>Reposición de dientes con planificación digital y materiales de primer nivel.</p></div></div>
+    <div class="card sv"><img src="img/n-implantes.jpg" alt="Implantes" loading="lazy"><div class="t"><h3>Implantes</h3><p>Reposición de dientes con planificación digital y materiales contrastados.</p></div></div>
     <div class="card sv"><img src="img/n-endodoncia.jpg" alt="Endodoncia" loading="lazy"><div class="t"><h3>Endodoncia</h3><p>Tratamiento de conductos para conservar tu diente natural.</p></div></div>
     <div class="card sv"><img src="img/n-ortodoncia.jpg" alt="Ortodoncia" loading="lazy"><div class="t"><h3>Ortodoncia</h3><p>Alineamiento dental para una sonrisa más sana y armónica.</p></div></div>
     <div class="card sv"><img src="img/n-periodoncia.jpg" alt="Periodoncia" loading="lazy"><div class="t"><h3>Periodoncia</h3><p>Cuidado y tratamiento de las encías para proteger tus dientes a largo plazo.</p></div></div>
     <div class="card sv"><img src="img/n-sedacion.jpg" alt="Sedación" loading="lazy"><div class="t"><h3>Sedación</h3><p>Cirugía dental bajo sedación, con el apoyo de nuestro anestesiólogo, para mayor comodidad y tranquilidad durante todo el proceso.</p></div></div>
-    <div class="card sv"><div class="imgw"><span class="newrib">NUEVO SERVICIO</span><img src="img/n-odontopediatria.jpg" alt="Odontopediatría" loading="lazy" style="object-position:50% 40%"></div><div class="t"><h3>Odontopediatría</h3><p>Atención dental para los más pequeños, con un trato cercano que les ayuda a perder el miedo al dentista.</p></div></div>
+    <div class="card sv"><div class="imgw"><span class="newrib">NUEVO SERVICIO</span><img src="img/n-odontopediatria.jpg" alt="Odontopediatría" loading="lazy" style="object-position:50% 40%"></div><div class="t"><h3>Odontopediatría</h3><p>Atención dental para los más pequeños, con un trato cercano que pensado para que se sientan tranquilos en la consulta.</p></div></div>
   </div>
 </div></section>
 
@@ -262,7 +262,7 @@ footer .row>div:first-child{flex:1 1 420px;max-width:620px}
   <img src="img/tecnologia-dental.jpg" alt="Escáner intraoral 3Shape" loading="lazy">
   <div>
     <div class="eyebrow">Tecnología</div>
-    <h2>Diagnósticos más precisos, visitas más cómodas</h2>
+    <h2>Diagnóstico digital, visitas más cómodas</h2>
     <p>Trabajamos con tecnología digital desde hace años: escáner intraoral, radiología digital y laboratorio digital. Nos permite planificar tu tratamiento con exactitud.</p>
     <ul class="ticks">
       <li>Sin pastas ni moldes incómodos</li>
@@ -279,13 +279,13 @@ footer .row>div:first-child{flex:1 1 420px;max-width:620px}
     <h2>Personas que te explican, no que te asustan</h2>
     <p class="lead">Una clínica del barrio con un equipo estable que sigue formándose. Dirigido por la Dra. Eva Martí Bowen, que ejerce la odontología desde 2001. <a href="eva-marti-bowen.html" style="color:#a46d3a;font-weight:600">Conoce su trayectoria →</a></p>
     <div class="team">
-      <a class="person" href="eva-marti-bowen.html" style="text-decoration:none;color:inherit;border-color:#a46d3a"><img src="img/EVA.jpg" alt="Eva Martí Bowen" loading="lazy"><b>Eva Martí Bowen</b><span>Dirección · Odontología</span><span style="display:block;color:#a46d3a;font-weight:600;margin-top:6px">Ver perfil →</span></a>
-      <div class="person"><img src="img/Alvaro-Villanueva-Castellote-Bowen.jpg" alt="Álvaro Villanueva Castellote" loading="lazy"><b>Álvaro Villanueva Castellote</b><span>Endodoncia</span></div>
-      <div class="person"><img src="img/fernando-sanchez-garcia.jpg" alt="Fernando Sánchez García" loading="lazy"><b>Fernando Sánchez García</b><span>Anestesiología y Reanimación</span></div>
-      <div class="person"><img src="img/Hortensia-segura-Alabau.jpg" alt="Hortensia Segura Alabau" loading="lazy"><b>Hortensia Segura Alabau</b><span>Higienista dental · ortodoncia</span></div>
-      <div class="person"><img src="img/Maria-Garcia-Obeso-Bowen.jpg" alt="María García Obeso" loading="lazy"><b>María García Obeso</b><span>Higienista dental · ortodoncia</span></div>
-      <div class="person"><img src="img/Maria-Gil-Bowen.jpg" alt="María Gil Ruiz" loading="lazy"><b>María Gil Ruiz</b><span>Higienista dental · periodoncia</span></div>
-      <div class="person"><img src="img/Sara-Domingo-Peris-Bowen-1.jpg" alt="Sara Domingo Peris" loading="lazy"><b>Sara Domingo Peris</b><span>Higienista dental · periodoncia</span></div>
+      <a class="person" href="eva-marti-bowen.html" style="text-decoration:none;color:inherit;border-color:#a46d3a"><img src="img/EVA.jpg" alt="Eva Martí Bowen" loading="lazy"><b>Eva Martí Bowen</b><span>Dirección · Odontología</span><span class="col">Col. 46/2703</span><span style="display:block;color:#a46d3a;font-weight:600;margin-top:6px">Ver perfil →</span></a>
+      <div class="person"><img src="img/Alvaro-Villanueva-Castellote-Bowen.jpg" alt="Álvaro Villanueva Castellote" loading="lazy"><b>Álvaro Villanueva Castellote</b><span>Endodoncia</span><span class="col">Col. 46/4560</span></div>
+      <div class="person"><img src="img/fernando-sanchez-garcia.jpg" alt="Fernando Sánchez García" loading="lazy"><b>Fernando Sánchez García</b><span>Anestesiología y Reanimación</span><span class="col">Col. 46/18050</span></div>
+      <div class="person"><img src="img/Hortensia-segura-Alabau.jpg" alt="Hortensia Segura Alabau" loading="lazy"><b>Hortensia Segura Alabau</b><span>Higienista dental · ortodoncia</span><span class="col">Col. 46/3347</span></div>
+      <div class="person"><img src="img/Maria-Garcia-Obeso-Bowen.jpg" alt="María García Obeso" loading="lazy"><b>María García Obeso</b><span>Odontóloga · ortodoncia</span><span class="col">Col. 46/2985</span></div>
+      <div class="person"><img src="img/Maria-Gil-Bowen.jpg" alt="María Gil Ruiz" loading="lazy"><b>María Gil Ruiz</b><span>Higienista dental · periodoncia</span><span class="col">Col. 46/127</span></div>
+      <div class="person"><img src="img/Sara-Domingo-Peris-Bowen-1.jpg" alt="Sara Domingo Peris" loading="lazy"><b>Sara Domingo Peris</b><span>Higienista dental · periodoncia</span><span class="col">Col. 46/1078</span></div>
     </div>
 </div></section>
 
@@ -307,7 +307,7 @@ footer .row>div:first-child{flex:1 1 420px;max-width:620px}
   <h2>Cómo es tu primera visita</h2>
   <div class="steps">
     <div class="step"><h3>Pides cita</h3><p>Por teléfono, WhatsApp o con el formulario. Te respondemos en horario de clínica.</p></div>
-    <div class="step"><h3>Revisión y escaneo</h3><p>Exploramos tu boca y, si hace falta, hacemos un escáner digital sin molestias.</p></div>
+    <div class="step"><h3>Revisión y escaneo</h3><p>Exploramos tu boca y, si hace falta, hacemos un escáner digital, sin pastas ni moldes.</p></div>
     <div class="step"><h3>Plan claro</h3><p>Te explicamos las opciones, los tiempos y el presupuesto antes de empezar nada.</p></div>
   </div>
 </div></section>
