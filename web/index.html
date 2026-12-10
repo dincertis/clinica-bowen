@@ -145,6 +145,10 @@ nav a{white-space:nowrap}
 .hbox>.eyebrow2{animation-delay:150ms}.hbox>h1{animation-delay:350ms;animation-duration:1500ms;animation-name:heroblur}.hbox>p{animation-delay:900ms}.hbox>.cta{animation-delay:1150ms}
 @keyframes heroin{from{opacity:0;transform:translateY(12px)}}
 @keyframes heroblur{from{opacity:0;transform:translateY(12px);filter:blur(10px)}}
+/* logo grande sobre el texto del hero (prueba) */
+.hero .hlogo{display:block;width:clamp(210px,24vw,340px);height:auto;margin:0 0 22px;margin-left:-.2%}
+.hbox>.hlogo{animation-delay:0ms}
+@media(max-width:820px){.hero .hlogo{width:min(62vw,240px);margin-bottom:16px}}
 /* hero: imágenes que se alternan (fundido). Para añadir una foto, una línea más en .hslides */
 .hslides{position:absolute;inset:0;z-index:0}
 .hslides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--pos,38% center);opacity:0;transition:opacity 1400ms ease-in-out}
@@ -226,7 +230,7 @@ footer .row>div:first-child{flex:1 1 420px;max-width:620px}
   <img data-src="img/screen.webp" alt="" data-velo style="--pos:60% center;--pos-m:62% center">
 </div>
 <div class="wrap">
-  <div class="hbox"><span class="eyebrow2">Eva Martí Bowen Clínica Dental · Valencia</span><h1>Tecnología de precisión en manos de confianza</h1>
+  <div class="hbox"><img class="hlogo" src="img/slogo_bowen-1.svg" alt="Bowen Clínica Dental" width="304" height="105" decoding="async"><span class="eyebrow2">Eva Martí Bowen Clínica Dental · Valencia</span><h1>Tecnología de precisión en manos de confianza</h1>
   <p>Diagnóstico digital, tratamientos explicados con claridad y un equipo que te acompaña en cada paso.</p>
   <div class="cta"><a class="btn" href="#cita">Pedir primera visita</a><a class="btn ghost" href="tel:+34963612545">Llamar 96 361 25 45</a></div></div>
 </div><button class="hpause" type="button" aria-pressed="false" aria-label="Pausar el pase de imágenes" hidden><svg class="i-pause" viewBox="0 0 14 14" aria-hidden="true"><rect x="2" y="1" width="3.5" height="12" rx="1"/><rect x="8.5" y="1" width="3.5" height="12" rx="1"/></svg><svg class="i-play" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9.5-5.5z"/></svg></button></div>
