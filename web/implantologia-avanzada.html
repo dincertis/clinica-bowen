@@ -139,13 +139,25 @@ a:focus-visible,.btn:focus-visible{outline:2px solid #8a7352;outline-offset:3px;
 @media (prefers-reduced-transparency:reduce){header{background:#fff;backdrop-filter:none;-webkit-backdrop-filter:none}}
 @media (prefers-contrast:more){header{background:#fff;border-bottom-color:#3a3631}}
 @media print{.rv .rvi:not(.in){opacity:1!important;transform:none!important}}
+
+/* cabecera a todo el ancho con texto superpuesto */
+.lhero{position:relative;overflow:hidden;background:#f4f1ec;min-height:clamp(460px,42vw,620px);display:flex;align-items:center;padding:0}
+.lhero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--op,60% 50%)}
+.lhero:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,#f8f5f0f5 0%,#f8f5f0e6 var(--v1,30%),#f8f5f099 var(--v2,44%),#f8f5f000 var(--v3,58%))}
+.lhero-t{position:relative;z-index:2;width:100%;padding-top:56px;padding-bottom:56px}
+.lhero-t>*{max-width:500px}
+.lhero h1{font-size:clamp(2.2rem,4.2vw,3.3rem);font-weight:300;line-height:1.1;margin:0 0 16px;color:#3a3631}
+.lhero p{color:#3d3a35}
+@media(max-width:820px){.lhero{display:flex;flex-direction:column;align-items:stretch;min-height:0}.lhero:before{display:none}.lhero-t{padding-top:36px;padding-bottom:8px}.lhero-img{position:relative;order:2;inset:auto;height:300px;object-position:var(--opm,62% 100%);-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 28%);mask-image:linear-gradient(180deg,transparent 0,#000 28%);margin-top:-30px}}
 </style></head><body>
 <header><div class="wrap"><a href="index.html"><img src="img/slogo_bowen-1.svg" alt="Bowen Clínica Dental"></a><nav><a href="index.html#avanzados">← Tratamientos avanzados</a><a class="btn" href="index.html#cita">Pedir cita</a></nav></div></header>
 <main>
-<section style="padding-top:56px"><div class="wrap dhero">
-  <div><div class="eyebrow">Tratamientos avanzados</div><h1>Implantología avanzada</h1><p>La implantología repone los dientes perdidos mediante implantes: pequeñas piezas de titanio que se integran en el hueso y hacen de raíz para una corona, un puente o una prótesis. Cuando el caso lo requiere, se recurre a técnicas avanzadas de planificación y cirugía.</p><p style="margin-top:22px"><a class="btn" href="index.html#cita">Consultar mi caso</a></p></div>
-  <img src="img/n-implantologia-avanzada.jpg" alt="Modelo de implante dental">
-</div></section>
+<section class="lhero" style="--op:72% 40%;--opm:62% 30%">
+  <img class="lhero-img" src="img/implantologia-destacado.webp" srcset="img/implantologia-destacado-800.webp 800w, img/implantologia-destacado.webp 1584w" sizes="100vw" width="1584" height="672" fetchpriority="high" alt="Dos profesionales de la clínica durante una cirugía de implantes, con la caja de instrumental de implantes sobre la mesa">
+  <div class="wrap lhero-t">
+    <div class="eyebrow">Tratamientos avanzados</div><h1>Implantología avanzada</h1><p>La implantología repone los dientes perdidos mediante implantes: pequeñas piezas de titanio que se integran en el hueso y hacen de raíz para una corona, un puente o una prótesis. Cuando el caso lo requiere, se recurre a técnicas avanzadas de planificación y cirugía.</p><p style="margin-top:22px"><a class="btn" href="index.html#cita">Consultar mi caso</a></p>
+  </div>
+</section>
 <section class="alt"><div class="wrap">
   <div class="eyebrow">En qué consiste</div><h2>Técnicas que aplicamos<span class="prov">Texto provisional</span></h2>
   <div class="tech"><div class="t"><h3>Carga inmediata</h3><p>Consiste en colocar una prótesis provisional sobre los implantes el mismo día de la cirugía o en las horas siguientes, en lugar de esperar los meses habituales de cicatrización. Requiere que el hueso dé suficiente estabilidad a los implantes y una valoración previa de cada caso, por lo que no es adecuada para todos los pacientes.</p></div><div class="t"><h3>Cirugía guiada</h3><p>La posición de los implantes se planifica en el ordenador a partir de un escáner 3D y un escaneado digital de la boca. Con esa planificación se fabrica una guía quirúrgica personalizada que orienta al cirujano durante la intervención. Permite colocar los implantes con mayor precisión y, en muchos casos, con una cirugía menos invasiva.</p></div><div class="t"><h3>Regeneración ósea guiada horizontal y vertical</h3><p>Cuando falta hueso para colocar un implante, se puede reconstruir con biomateriales de relleno protegidos por una membrana, que mantiene el espacio mientras el hueso se forma. La regeneración horizontal recupera anchura del hueso y la vertical, altura. Prepara la zona para que el implante quede bien sustentado.</p></div></div>
