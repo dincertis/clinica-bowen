@@ -2,7 +2,7 @@
 // con rutas absolutas porque los artículos viven en /blog/<slug>/.
 import { DOMINIO, TEMAS, AUTORES, CLINICA } from "./config.js";
 import { escapar, minutosLectura } from "./texto.js";
-import { metaRobots } from "./indexacion.js";
+import { metaRobots, dominioPublico } from "./indexacion.js";
 
 const MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
 
@@ -18,6 +18,20 @@ export function fechaLarga(iso) {
 const TITULO_BLOG = "Blog de la Clínica Dental Martí Bowen";
 const DESCRIPCION_BLOG = "Consejos de salud oral, tratamientos y novedades de la Clínica Dental Martí Bowen en Valencia, escritos por el equipo de la clínica.";
 
+// Imagen de la tarjeta al compartir: la portada del artículo o, si no tiene, la tarjeta general de la web.
+// og:url y og:image usan dominioPublico(): nueva. mientras INDEXAR = false, el definitivo al lanzar.
+const ALT_COMPARTIR = "Bowen Clínica Dental, Valencia: logotipo y gabinete de la clínica con el sillón dental";
+function imagenCompartir(imagen) {
+  if (imagen) return `<meta property="og:image" content="${dominioPublico()}${escapar(imagen)}">`;
+  return [
+    `<meta property="og:image" content="${dominioPublico()}/img/compartir.jpg">`,
+    `<meta property="og:image:type" content="image/jpeg">`,
+    `<meta property="og:image:width" content="1200">`,
+    `<meta property="og:image:height" content="630">`,
+    `<meta property="og:image:alt" content="${ALT_COMPARTIR}">`
+  ].join("\n  ");
+}
+
 function cabeza({ titulo, descripcion, canonica, imagen, tipo, extra = "" }) {
   return `<!doctype html>
 <html lang="es">
@@ -32,8 +46,9 @@ function cabeza({ titulo, descripcion, canonica, imagen, tipo, extra = "" }) {
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="${escapar(titulo)}">
   <meta property="og:description" content="${escapar(descripcion)}">
-  <meta property="og:url" content="${DOMINIO}${canonica}">
-  ${imagen ? `<meta property="og:image" content="${DOMINIO}${escapar(imagen)}">` : ""}
+  <meta property="og:site_name" content="${escapar(CLINICA.nombre)}">
+  <meta property="og:url" content="${dominioPublico()}${canonica}">
+  ${imagenCompartir(imagen)}
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
