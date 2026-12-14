@@ -1,6 +1,10 @@
 // Datos fijos del blog de la Clínica Dental Martí Bowen. Los temas y autores se amplían aquí.
 // DOMINIO: cámbialo al definitivo cuando se decida el alojamiento.
 export const DOMINIO = "https://clinicadentalmartibowen.com";
+// DOMINIO_PRUEBAS: dirección donde se prueba la web antes del lanzamiento. Mientras INDEXAR = false,
+// las tarjetas para compartir (og:url, og:image) apuntan aquí, porque en DOMINIO sigue la web antigua
+// y la imagen aún no existe allí. Al lanzar (INDEXAR = true) pasan solas a DOMINIO.
+export const DOMINIO_PRUEBAS = "https://nueva.clinicadentalmartibowen.com";
 
 // INDEXAR: interruptor único del bloqueo a buscadores (ver «Día del lanzamiento» en el README).
 // false mientras la web está en pruebas (nueva.clinicadentalmartibowen.com): todas las páginas llevan
