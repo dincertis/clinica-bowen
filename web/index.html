@@ -218,7 +218,12 @@ section.soc{background:#3f3c36;color:#f3eee7;padding:56px 0;text-align:center}
 .socs img{display:block;max-width:100%}
 .soc a:focus-visible{outline-color:#e3c29d}
 @media (hover:hover) and (pointer:fine){.socs a:hover{opacity:1}
-.socs .soc-p{display:flex;flex-direction:column;align-items:center;gap:4px}.socs .soc-p small{font-size:.72rem;color:#d8c6aa;white-space:nowrap}}
+}
+/* quién es socio: se muestra al pasar el ratón o al llegar con el teclado */
+.socs .soc-p{position:relative}
+.socs .soc-p::after{content:attr(data-socio);position:absolute;left:50%;bottom:calc(100% + 8px);transform:translate(-50%,4px);background:#f3eee7;color:#3f3c36;font-size:.75rem;line-height:1.3;padding:6px 10px;border-radius:8px;white-space:nowrap;box-shadow:0 4px 14px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:opacity 160ms ease,transform 160ms var(--ease-out);z-index:2}
+.socs .soc-p:hover::after,.socs .soc-p:focus-within::after{opacity:1;transform:translate(-50%,0)}
+@media (prefers-reduced-motion:reduce){.socs .soc-p::after{transition:none}}
 @media(max-width:600px){.socs{gap:22px 30px}.socs img{zoom:.85}}
 
 /* redes */
@@ -334,14 +339,14 @@ footer .row>div:first-child{flex:1 1 420px;max-width:620px}
 
 <section id="calidad" class="soc"><div class="wrap">
   <h2>Compromiso Bowen con la calidad</h2>
-  <p class="lead">La clínica es socia de estas sociedades científicas y organizaciones del sector, que nos ayudan a mantener nuestra formación al día. En la SEDO, la socia es nuestra ortodoncista, María García Obeso.</p>
+  <p class="lead">La clínica y su equipo forman parte de estas sociedades científicas y organizaciones del sector, que nos ayudan a mantener nuestra formación al día.</p>
   <ul class="socs">
 <li><a href="https://dentalq.es/sobre-dentalquality/" target="_blank" rel="noopener noreferrer" aria-label="Dental Quality (se abre en una pestaña nueva)"><img src="img/logos/Q-dental.png" alt="Dental Quality" width="187" height="170" loading="lazy" style="width:56px;height:auto"></a></li>
-<li class="soc-p"><a href="https://www.sedo.es/" target="_blank" rel="noopener noreferrer" aria-label="SEDO · Sociedad Española de Ortodoncia, de la que es socia María García Obeso (se abre en una pestaña nueva)"><img src="img/logos/sedo.png" alt="SEDO · Sociedad Española de Ortodoncia" width="370" height="90" loading="lazy" style="width:120px;height:auto"></a><small>Socia: María García Obeso</small></li>
+<li class="soc-p" data-socio="Socia: María García Obeso"><a href="https://www.sedo.es/" target="_blank" rel="noopener noreferrer" aria-label="SEDO · Sociedad Española de Ortodoncia, de la que es socia María García Obeso (se abre en una pestaña nueva)"><img src="img/logos/sedo.png" alt="SEDO · Sociedad Española de Ortodoncia" width="370" height="90" loading="lazy" style="width:120px;height:auto"></a></li>
 <li><a href="https://www.iti.org/" target="_blank" rel="noopener noreferrer" aria-label="ITI · International Team for Implantology (se abre en una pestaña nueva)"><img src="img/logos/iti.png" alt="ITI · International Team for Implantology" width="173" height="172" loading="lazy" style="width:52px;height:auto"></a></li>
 <li><a href="https://www.sepes.org/" target="_blank" rel="noopener noreferrer" aria-label="SEPES · Sociedad Española de Prótesis Estomatológica y Estética (se abre en una pestaña nueva)"><img src="img/logos/sepes.png" alt="SEPES · Sociedad Española de Prótesis Estomatológica y Estética" width="379" height="127" loading="lazy" style="width:130px;height:auto"></a></li>
 <li><a href="https://sepa.es/" target="_blank" rel="noopener noreferrer" aria-label="SEPA · Sociedad Española de Periodoncia y Osteointegración (se abre en una pestaña nueva)"><img src="img/logos/sepa.png" alt="SEPA · Sociedad Española de Periodoncia y Osteointegración" width="365" height="154" loading="lazy" style="width:112px;height:auto"></a></li>
-<li><a href="https://secibonline.com/" target="_blank" rel="noopener noreferrer" aria-label="SECIB · Sociedad Española de Cirugía Bucal (se abre en una pestaña nueva)"><img src="img/logos/secib-2.png" alt="SECIB · Sociedad Española de Cirugía Bucal" width="396" height="120" loading="lazy" style="width:130px;height:auto"></a></li>
+<li class="soc-p" data-socio="Miembro titular numerario: Eva Martí Bowen"><a href="https://secibonline.com/" target="_blank" rel="noopener noreferrer" aria-label="SECIB · Sociedad Española de Cirugía Bucal, de la que Eva Martí Bowen es miembro titular numerario (se abre en una pestaña nueva)"><img src="img/logos/secib-2.png" alt="SECIB · Sociedad Española de Cirugía Bucal" width="396" height="120" loading="lazy" style="width:130px;height:auto"></a></li>
 <!-- Pendiente de confirmar que la clínica es socia: <li><a href="https://www.aede.info/" target="_blank" rel="noopener noreferrer" aria-label="AEDE · Asociación Española de Endodoncia (se abre en una pestaña nueva)"><img src="img/logos/aede.png" alt="AEDE · Asociación Española de Endodoncia" width="397" height="41" loading="lazy" style="width:170px;height:auto"></a></li> -->
   </ul>
 </div></section>
@@ -392,9 +397,11 @@ footer .row>div:first-child{flex:1 1 420px;max-width:620px}
     <div><label for="e">Email (opcional)</label><input id="e" type="email"></div>
     <div><label for="m">Motivo</label><select id="m"><option>Revisión / primera visita</option><option>Higiene dental</option><option>Implantes</option><option>Endodoncia</option><option>Otro</option></select></div>
     <div><label for="c">Comentarios</label><textarea id="c" rows="3"></textarea></div>
-    <label class="check"><input type="checkbox" required><span>He leído la <a href="privacidad.html">política de privacidad</a> y acepto que la clínica me contacte para gestionar mi cita.</span></label>
+    <div aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden"><label for="w">No rellenes este campo</label><input id="w" tabindex="-1" autocomplete="off"></div>
+    <label class="check"><input id="a" type="checkbox" required><span>He leído la <a href="privacidad.html">política de privacidad</a> y acepto que la clínica me contacte para gestionar mi cita.</span></label>
     <button class="btn" type="submit">Solicitar cita</button>
-    <small id="ok" style="display:none;color:var(--green-d)">Gracias. Hemos recibido tu solicitud y te contactaremos pronto.</small>
+    <small id="ok" role="status" style="display:none;color:var(--green-d)">Gracias. Hemos recibido tu solicitud y te contactaremos pronto.</small>
+    <small id="err" role="alert" style="display:none;color:#a33">No hemos podido enviar la solicitud. Llámanos al <a href="tel:+34963612545">96 361 25 45</a> o escríbenos por <a href="https://wa.me/34620743417">WhatsApp</a>.</small>
   </form>
 </div></section>
 </main>
@@ -406,7 +413,16 @@ footer .row>div:first-child{flex:1 1 420px;max-width:620px}
   </div>
   <div class="kit"><img src="img/pie-kitdigital-1024x95-1.png" alt="Financiado por la Unión Europea · Kit Digital" loading="lazy"></div>
 </div></footer>
-<script>document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();document.getElementById('ok').style.display='block'})</script>
+<script>
+/* Formulario de cita: lo recibe n8n (flujo «Clínica Bowen · Formulario de cita») y lo manda por correo a la clínica. */
+(function(){var f=document.getElementById('f'),t0=Date.now(),ok=document.getElementById('ok'),err=document.getElementById('err'),b=f.querySelector('button[type=submit]');
+function v(id){return document.getElementById(id).value}
+f.addEventListener('submit',function(e){e.preventDefault();ok.style.display='none';err.style.display='none';b.disabled=true;
+fetch('https://n8n.davidincertis.com/webhook/clinica-bowen-cita',{method:'POST',headers:{'Content-Type':'application/json'},
+body:JSON.stringify({nombre:v('n'),telefono:v('t'),email:v('e'),motivo:v('m'),comentarios:v('c'),acepto:document.getElementById('a').checked,web:v('w'),t:t0})})
+.then(function(r){return r.ok?r.json():{ok:false}}).then(function(d){if(d&&d.ok){f.reset();ok.style.display='block'}else{err.style.display='block'}})
+.catch(function(){err.style.display='block'}).then(function(){b.disabled=false})})})();
+</script>
 <script>
 (function(){var d=document.documentElement,h=document.querySelector('header');
 function s(){if(h)h.classList.toggle('scrolled',window.scrollY>4)}
