@@ -29,6 +29,21 @@ curl -sI https://nueva.clinicadentalmartibowen.com/ | grep -i x-robots-tag
 
 **Si aun así Google la encuentra:** el `Disallow: /` impide que Google rastree las páginas y, por tanto, que lea su `noindex`. Si alguien enlaza la dirección de pruebas, Google podría listar la URL sin contenido. Es poco probable en un subdominio nuevo sin enlaces; si pasara, se pide la retirada en Search Console (*Retiradas*). Lo más seguro de todo sería proteger el subdominio con contraseña desde el panel del hosting.
 
+## Sección de equipo: foto interactiva
+
+En la portada, la foto de equipo va de lado a lado. Al pasar el ratón por una persona se ilumina su contorno y sale su nombre; al pulsar (o tocar, en móvil) se abre su ficha.
+
+- **Textos y titulaciones:** solo en las fichas (`<dialog class="ficha">`) de `web/index.html`. El recuadro de la foto y la lista de móvil los leen de ahí.
+- **Retratos de las fichas:** `web/img/equipo/<persona>-ficha.webp` (900×1350, vertical).
+- **Cambiar la foto de equipo** (la actual es un montaje provisional): ajusta en [`herramientas/equipo/equipo.json`](herramientas/equipo/equipo.json) la caja y los puntos de cada persona (coordenadas sobre la foto a 1600 px de ancho) y ejecuta
+
+  ```
+  pip install onnxruntime opencv-python-headless pillow numpy
+  python3 herramientas/equipo/recortar.py ruta/a/la-foto.png
+  ```
+
+  La primera vez descarga ~1,3 GB de modelos. Recorta las siluetas, guarda las imágenes y reescribe el bloque `equipo:escena` de la portada. Mira `revision-equipo.jpg` (no se sube) para comprobar las siluetas. Si la foto nueva se llama igual, los visitantes pueden ver la antigua en caché unas horas.
+
 ## Tarjeta para compartir (WhatsApp, Facebook)
 
 Al pegar un enlace de la web en WhatsApp, Facebook, LinkedIn o X sale una vista previa con imagen, título y descripción. La dan las metas Open Graph (`og:*`) y `twitter:*` del `<head>`:
