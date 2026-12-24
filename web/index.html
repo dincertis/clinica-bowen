@@ -59,19 +59,6 @@ h2{font-size:clamp(1.6rem,3.5vw,2.3rem);line-height:1.2;margin:0 0 10px;color:va
 .ticks{list-style:none;padding:0;margin:18px 0 0}.ticks li{padding-left:28px;position:relative;margin:8px 0}
 .ticks li:before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:700}
 .logos{margin-top:26px;background:#38342f;border-radius:12px;padding:14px 20px;display:inline-block}.logos img{height:34px}
-.team{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:10px}
-.person{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;text-align:center}
-.person .ph{width:92px;height:92px;border-radius:50%;margin:0 auto 10px;background:#f1e6d8;display:grid;place-items:center;color:var(--green);font-size:1.6rem}
-.person b{display:block;color:var(--brand)}.person span{font-size:.9rem;color:#6a645c}.person .col{display:block;font-size:.8rem;margin-top:2px}
-.person{position:relative}.pbtn{all:unset;display:block;cursor:pointer;width:100%;border-radius:12px}.pbtn:focus-visible{outline:2px solid #a46d3a;outline-offset:4px}.person .vp{display:block;color:#a46d3a;font-weight:600;margin-top:6px;text-decoration:none;font-size:.9rem}
-.pop{position:absolute;left:50%;top:-8px;transform:translate(-50%,8px);width:300px;max-width:90vw;background:#fff;border:1px solid #e6dfd5;border-radius:14px;box-shadow:0 18px 40px rgba(40,30,20,.18);padding:16px 18px;text-align:left;z-index:30;opacity:0;visibility:hidden;transition:opacity .18s ease,transform .18s ease,visibility 0s .18s}
-.person:hover .pop,.person:focus-within .pop,.person.open .pop{opacity:1;visibility:visible;transform:translate(-50%,0);transition:opacity .18s ease,transform .18s ease}
-.person.closed .pop{opacity:0!important;visibility:hidden!important}
-.pop .ph2{display:flex;gap:12px;align-items:center;margin-bottom:10px}.pop .ph2 img{width:58px;height:58px;margin:0;border-width:2px}.pop .ph2 b{font-size:1rem}.pop .ph2 span{font-size:.82rem}
-.pop ul{margin:0;padding-left:18px;font-size:.88rem;color:#3a3631;line-height:1.45}.pop li{margin:3px 0}.pop small{display:block;margin-top:8px;color:#6a645c;font-size:.78rem}.pop .pv{display:inline-block;margin-top:8px;color:#a46d3a;font-weight:600;font-size:.85rem;text-decoration:none}
-@media(prefers-reduced-motion:reduce){.pop{transition:none!important}}
-@media(max-width:700px){.pop{position:fixed;left:12px;right:12px;bottom:12px;top:auto;width:auto;max-width:none;transform:translateY(12px)}.person:hover .pop,.person:focus-within .pop,.person.open .pop{transform:none}.person:not(.open) .pop{opacity:0;visibility:hidden}}
-
 .steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
 .step{counter-increment:s}.step:before{content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--green);color:#fff;font-weight:700;margin-bottom:10px}
 .step h3{margin:0 0 4px;color:var(--brand);font-size:1.05rem}.step p{margin:0;color:#6a645c;font-size:.95rem}
@@ -88,8 +75,6 @@ footer a{color:#f3eee7}footer .row{display:flex;flex-wrap:wrap;gap:24px;justify-
 footer .kit{margin-top:22px;background:#fff;border-radius:8px;padding:8px}footer .kit img{width:100%;max-width:768px;margin:0 auto}
 
 .card.sv{padding:0;overflow:hidden}.card.sv img{width:100%;height:170px;object-fit:cover}.card.sv .t{padding:18px 22px 22px}.card.sv h3{margin:0 0 6px}
-.person img{width:110px;height:110px;border-radius:50%;object-fit:cover;object-position:50% 18%;margin:0 auto 10px;border:3px solid #f1e6d8}
-.team{grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}
 .rev{border:1px solid var(--line);border-style:solid;color:var(--ink)}.rev p{margin:10px 0 12px}.rev b{color:var(--brand)}.rev small a{color:inherit;white-space:nowrap;text-decoration:underline;text-underline-offset:2px}
 .hours{border-collapse:collapse;width:100%;font-size:.93rem;margin:0 0 14px}.hours td{padding:5px 0;border-bottom:1px solid var(--line)}.hours td:first-child{font-weight:600;color:var(--brand);width:34%}
 .contact-btns{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 16px}
@@ -112,7 +97,7 @@ footer .kit{margin-top:22px;background:#fff;border-radius:8px;padding:8px}footer
 @media(max-width:820px){nav a:not(.btn){display:none}.split{grid-template-columns:1fr}section{padding:52px 0}.hero{align-items:flex-start}.hero:before{background:linear-gradient(180deg,#f8f5f0f2 0%,#f8f5f0e0 45%,#f8f5f000 85%)}}
 h1,h2,h3,.adc h3{font-family:"Jost","Josefin Sans","Century Gothic",system-ui,sans-serif}h2{font-weight:300;letter-spacing:.005em}h3,.adc h3{font-weight:400}.hero .eyebrow2{display:block;font-family:"Jost",system-ui,sans-serif;font-weight:500;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:#4a4a42;margin:0 0 18px}
 header .wrap{max-width:none;padding-left:max(22px,6vw);padding-right:max(22px,6vw)}.advgrid{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}.adc img,.advph{height:190px}.advph{background:linear-gradient(135deg,#4a443d,#2f2b27);display:grid;place-items:end start;padding:12px}.advph small{font-size:.7rem;color:#e3c29d;border:1px solid #6b6258;border-radius:999px;padding:2px 10px}.adc .t{padding:22px 24px 26px}.adc h3{font-size:1.3rem;margin:0 0 12px}.advnote{color:#b9afa2!important;font-size:.9rem!important}
-.btn{color:#3a3631}.step:before{color:#3a3631}.stars{color:#dbccb2!important}.adv{background:#f3ece0;color:#3a3631}.adv .eyebrow{color:#8a7352}.adv h2{color:#3a3631}.adv .lead{color:#6a645c}.adc{background:#fff;border:1px solid #e6dfd5;border-radius:6px}.adc h3{color:#3a3631}.adc li{color:#3a3631}.adc li:before{color:#b59d78}.advnote{color:#8a8378!important}.card,.card.sv{border-radius:6px}.card.sv img{border-radius:0}.newrib{background:#dbccb2;color:#3a3631;box-shadow:0 2px 8px #0002}.eyebrow{color:#8a7352}.ticks li:before{color:#b59d78}.person .ph{color:#8a7352}.btn.wa{background:#25D366;color:#fff}.check{align-items:flex-start}.check input{flex:none}.check a{color:#8a7352;text-decoration:underline}a.adc{text-decoration:none;color:inherit;transition:box-shadow .2s,transform .2s}.adc .more{display:block;margin-top:14px;font-weight:600;color:#8a7352;font-size:.93rem}
+.btn{color:#3a3631}.step:before{color:#3a3631}.stars{color:#dbccb2!important}.adv{background:#f3ece0;color:#3a3631}.adv .eyebrow{color:#8a7352}.adv h2{color:#3a3631}.adv .lead{color:#6a645c}.adc{background:#fff;border:1px solid #e6dfd5;border-radius:6px}.adc h3{color:#3a3631}.adc li{color:#3a3631}.adc li:before{color:#b59d78}.advnote{color:#8a8378!important}.card,.card.sv{border-radius:6px}.card.sv img{border-radius:0}.newrib{background:#dbccb2;color:#3a3631;box-shadow:0 2px 8px #0002}.eyebrow{color:#8a7352}.ticks li:before{color:#b59d78}.btn.wa{background:#25D366;color:#fff}.check{align-items:flex-start}.check input{flex:none}.check a{color:#8a7352;text-decoration:underline}a.adc{text-decoration:none;color:inherit;transition:box-shadow .2s,transform .2s}.adc .more{display:block;margin-top:14px;font-weight:600;color:#8a7352;font-size:.93rem}
 /* mobile-native: capa de plataforma */
 html{-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%}
 a,button,.btn,summary,label.check{touch-action:manipulation}
@@ -137,7 +122,7 @@ header.scrolled{border-bottom-color:#3a36311a;box-shadow:0 10px 24px -14px #3a36
 header .wrap{height:auto;min-height:68px}
 nav a:not(.btn){font-weight:500;letter-spacing:.005em;transition:color 150ms ease}
 a.adc{transition:box-shadow 200ms var(--ease-out),transform 200ms var(--ease-out)}
-.adc,.tech .t,.card,.person,.rev,form{border-color:transparent;box-shadow:0 0 0 1px #3a363112,0 1px 2px #3a36310a}
+.adc,.tech .t,.card,.rev,form{border-color:transparent;box-shadow:0 0 0 1px #3a363112,0 1px 2px #3a36310a}
 input,select,textarea{transition:border-color 150ms ease,box-shadow 150ms ease}
 input:focus,select:focus,textarea:focus{outline:none;border-color:#8a7352;box-shadow:0 0 0 3px #dbccb2aa}
 a:focus-visible,.btn:focus-visible{outline:2px solid #8a7352;outline-offset:3px;border-radius:6px}
@@ -235,7 +220,60 @@ footer .row>div:first-child{flex:1 1 420px;max-width:620px}
 .follow a:active{transform:scale(.95)}
 @media (hover:hover) and (pointer:fine){.follow a:hover{background:#4a4a42;border-color:#dbccb2}}
 @media(max-width:600px){.flinks{align-items:flex-start}}
+/* equipo: foto interactiva a todo el ancho. La geometría sale de herramientas/equipo/recortar.py */
+#equipo{padding-bottom:0;container-type:inline-size}
+#equipo .lead{margin-bottom:14px}
+.eq-pista{margin:0 0 26px;color:#8a7352;font-size:.95rem}.eq-pista .dedo{display:none}
+/* alto: la pantalla menos la cabecera, sin que la foto deje huecos ni corte a nadie por los lados */
+.eq-foto{--h:clamp(100cqw/var(--prop),100svh - 68px,100cqw/var(--gente));--w:calc(var(--h)*var(--prop));position:relative;overflow:hidden;height:var(--h);background:#e9e4dc}
+.eq-escena{position:absolute;top:0;left:clamp(100cqw - var(--w),50cqw - var(--w)*var(--centro),0px);width:var(--w);height:100%}
+.eq-escena>*{position:absolute}
+.eq-base,.eq-velo,.eq-zonas{inset:0;width:100%;height:100%}
+.eq-velo{background:#26221e;opacity:0;pointer-events:none;transition:opacity 220ms ease}
+.eq-escena.on .eq-velo{opacity:.5}
+.eq-sil{max-width:none;opacity:0;pointer-events:none;filter:drop-shadow(0 0 1.5px #fff) drop-shadow(0 0 2px #fff) drop-shadow(0 0 16px #ffe9c4);transition:opacity 180ms ease}
+.eq-sil.on{opacity:1}
+.eq-z{fill:transparent;cursor:pointer;outline:none;pointer-events:all}
+.eq-panel{position:absolute;left:0;top:0;width:max-content;max-width:calc(100% - 24px);padding:12px 18px 13px;border-radius:12px;background:#ffffffbd;-webkit-backdrop-filter:blur(14px) saturate(160%);backdrop-filter:blur(14px) saturate(160%);box-shadow:0 0 0 1px #ffffff80,0 14px 34px #1f1c1940;text-align:center;line-height:1.35;pointer-events:none;opacity:0;transition:opacity 160ms ease}
+.eq-panel.on{opacity:1}
+.eq-panel b,.eq-panel span{display:block}
+.eq-panel b{font-family:"Jost",system-ui,sans-serif;font-weight:500;font-size:1.12rem;color:#2f2c28}
+.eq-panel .r{font-size:.9rem;color:#38342e}.eq-panel .c{font-size:.8rem;color:#38342e}
+.eq-panel .v{margin-top:5px;font-size:.84rem;font-weight:600;color:#5f3a14}
+.eq-lista{display:none;list-style:none;margin:0;padding:0}
+.eq-lista button{all:unset;box-sizing:border-box;display:flex;align-items:center;gap:14px;width:100%;min-height:56px;padding:12px 0;cursor:pointer}
+.eq-lista li+li{border-top:1px solid var(--line)}
+.eq-lista b{display:block;font-weight:600;color:var(--brand);line-height:1.3}.eq-lista span span{display:block;font-size:.88rem;color:#6a645c}
+.eq-lista svg{flex:none;margin-left:auto;width:18px;height:18px;fill:none;stroke:#8a7352;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.eq-lista button:focus-visible{outline:2px solid #8a7352;outline-offset:2px;border-radius:6px}
+/* en móvil la foto queda pequeña: debajo va la lista con los nombres, que abre las mismas fichas */
+@media(max-width:820px){.eq-lista{display:block;padding:10px 0 34px}}
+@media(hover:none){.eq-pista .raton{display:none}.eq-pista .dedo{display:inline}}
+@media(prefers-reduced-transparency:reduce){.eq-panel{background:#fff;-webkit-backdrop-filter:none;backdrop-filter:none}}
+/* ficha: foto a la izquierda a toda la altura, perfil a la derecha */
+.ficha{width:min(920px,calc(100vw - 32px));max-width:none;height:min(600px,calc(100dvh - 32px));max-height:none;padding:0;border:0;border-radius:14px;overflow:hidden;background:#fff;color:var(--ink);box-shadow:0 30px 80px #1f1c1966;opacity:0;transform:scale(.97);transition:opacity 180ms ease,transform 180ms var(--ease-out),overlay 180ms allow-discrete,display 180ms allow-discrete}
+.ficha[open]{opacity:1;transform:none;transition-duration:240ms}
+.ficha::backdrop{background:#1f1c19a6;opacity:0;transition:opacity 180ms ease,overlay 180ms allow-discrete,display 180ms allow-discrete}
+.ficha[open]::backdrop{opacity:1}
+@starting-style{.ficha[open]{opacity:0;transform:scale(.97)}.ficha[open]::backdrop{opacity:0}}
+.ficha-c{display:grid;grid-template-columns:minmax(0,43.5%) 1fr;height:100%}
+.ficha-c>img{width:100%;height:100%;min-height:0;object-fit:cover;object-position:50% 20%}
+.ficha-t{min-height:0;overflow-y:auto;overscroll-behavior:contain;display:flex;flex-direction:column;justify-content:safe center;padding:52px clamp(24px,4vw,48px) 40px}
+.ficha h3{margin:0 0 4px;font-size:clamp(1.5rem,2.6vw,2rem);font-weight:300;line-height:1.15;color:var(--brand)}
+.ficha .rol{margin:0 0 22px;color:#86572c;font-weight:500}
+.ficha ul{margin:0;padding:0;list-style:none}.ficha li{padding:10px 0;border-top:1px solid var(--line);line-height:1.5}
+.ficha .col{margin:0;padding-top:12px;border-top:1px solid var(--line);color:#6a645c;font-size:.88rem}
+.ficha .btn{align-self:flex-start;margin-top:22px}
+.ficha-x{position:absolute;top:12px;right:12px;width:44px;height:44px;display:grid;place-items:center;padding:0;border:0;border-radius:50%;background:#ffffffd9;cursor:pointer;transition:background-color 150ms ease,transform 120ms var(--ease-out)}
+.ficha-x:active{transform:scale(.95)}.ficha-x:focus-visible{outline:2px solid #8a7352;outline-offset:2px}
+.ficha-x svg{width:20px;height:20px;fill:none;stroke:#3a3631;stroke-width:1.8;stroke-linecap:round}
+@media(hover:hover) and (pointer:fine){.ficha-x:hover{background:#f3ece0}}
+html:has(.ficha[open]){overflow:hidden;scrollbar-gutter:stable}
+/* móvil: la foto arriba y el perfil debajo, en una sola hoja que se desplaza */
+@media(max-width:640px){.ficha{height:auto;max-height:calc(100dvh - 32px);overflow-y:auto;overscroll-behavior:contain}.ficha-c{display:block;height:auto}.ficha-c>img{height:min(46dvh,400px);object-position:50% 12%}.ficha-t{overflow:visible;padding:24px 22px 28px}.ficha-x{position:fixed}}
+@media(prefers-reduced-motion:reduce){.ficha,.ficha[open]{transform:none}@starting-style{.ficha[open]{transform:none}}}
 </style>
+<noscript><style>.eq-lista,.eq-pista{display:none!important}.ficha{display:block;position:static;opacity:1;transform:none;margin:20px auto;height:auto}.ficha-x{display:none}</style></noscript>
 </head>
 <body>
 
@@ -322,16 +360,149 @@ footer .row>div:first-child{flex:1 1 420px;max-width:620px}
     <div class="eyebrow">Equipo</div>
     <h2>Un equipo de especialistas que te acompaña en cada paso</h2>
     <p class="lead">Una clínica del barrio con un equipo estable que sigue formándose. Dirigido por la Dra. Eva Martí Bowen, que trabaja en clínica dental desde 1992 y ejerce como dentista desde 2001. <a href="eva-marti-bowen.html" style="color:#a46d3a;font-weight:600">Conoce su trayectoria →</a></p>
-    <div class="team">
-      <div class="person" style="border-color:#a46d3a"><button type="button" class="pbtn" aria-expanded="false" aria-controls="pop-eva"><img src="img/EVA.jpg" alt="" loading="lazy"><b>Eva Martí Bowen</b><span>Dirección · Odontología</span><span class="col">Col. 46/2703</span></button><a class="vp" href="eva-marti-bowen.html">Ver perfil →</a><div class="pop" id="pop-eva" role="region" aria-label="Titulación de Dra. Eva Martí Bowen"><div class="ph2"><img src="img/EVA.jpg" alt="" loading="lazy"><div><b>Dra. Eva Martí Bowen</b><span>Dirección · Odontología</span></div></div><ul><li>Doctora en Odontología por la Universitat de València.</li><li>Máster en Cirugía e Implantología Oral.</li><li>Miembro del ITI (International Team for Implantology).</li><li>Dentista desde 2001; al frente de su clínica desde 2003.</li></ul><small>Nº de colegiado 46/2703</small><a class="pv" href="eva-marti-bowen.html">Ver perfil completo →</a></div></div>
-      <div class="person"><button type="button" class="pbtn" aria-expanded="false" aria-controls="pop-alvaro"><img src="img/Alvaro-Villanueva-Castellote-Bowen.jpg" alt="" loading="lazy"><b>Álvaro Villanueva Castellote</b><span>Endodoncia</span><span class="col">Col. 46/4560</span></button><div class="pop" id="pop-alvaro" role="region" aria-label="Titulación de Dr. Álvaro Villanueva Castellote"><div class="ph2"><img src="img/Alvaro-Villanueva-Castellote-Bowen.jpg" alt="" loading="lazy"><div><b>Dr. Álvaro Villanueva Castellote</b><span>Endodoncia</span></div></div><ul><li>Doctor en Odontología.</li><li>Máster en Endodoncia y formación en microcirugía endodóntica.</li><li>Endodoncista de la clínica desde 2017.</li></ul><small>Nº de colegiado 46/4560</small></div></div>
-      <div class="person"><button type="button" class="pbtn" aria-expanded="false" aria-controls="pop-fernando"><img src="img/fernando-sanchez-garcia.jpg" alt="" loading="lazy"><b>Fernando Sánchez García</b><span>Anestesiología y Reanimación</span><span class="col">Col. 46/18050</span></button><div class="pop" id="pop-fernando" role="region" aria-label="Titulación de Dr. Fernando Sánchez García"><div class="ph2"><img src="img/fernando-sanchez-garcia.jpg" alt="" loading="lazy"><div><b>Dr. Fernando Sánchez García</b><span>Anestesiología y Reanimación</span></div></div><ul><li>Doctor en Medicina y Cirugía.</li><li>Especialista en Anestesiología y Reanimación.</li><li>Se ocupa de la sedación en la cirugía dental.</li></ul><small>Nº de colegiado 46/18050</small></div></div>
-      <div class="person"><button type="button" class="pbtn" aria-expanded="false" aria-controls="pop-hortensia"><img src="img/Hortensia-segura-Alabau.jpg" alt="" loading="lazy"><b>Hortensia Segura Alabau</b><span>Higienista dental · ortodoncia</span><span class="col">Col. 46/3347</span></button><div class="pop" id="pop-hortensia" role="region" aria-label="Titulación de Hortensia Segura Alabau"><div class="ph2"><img src="img/Hortensia-segura-Alabau.jpg" alt="" loading="lazy"><div><b>Hortensia Segura Alabau</b><span>Higienista dental · ortodoncia</span></div></div><ul><li>Técnico superior en Higiene Bucodental.</li><li>Técnico en Cuidados Auxiliares de Enfermería.</li></ul><small>Nº de colegiado 46/3347</small></div></div>
-      <div class="person"><button type="button" class="pbtn" aria-expanded="false" aria-controls="pop-mgarcia"><img src="img/Maria-Garcia-Obeso-Bowen.jpg" alt="" loading="lazy"><b>María García Obeso</b><span>Odontóloga · ortodoncia</span><span class="col">Col. 46/2985</span></button><div class="pop" id="pop-mgarcia" role="region" aria-label="Titulación de María García Obeso"><div class="ph2"><img src="img/Maria-Garcia-Obeso-Bowen.jpg" alt="" loading="lazy"><div><b>María García Obeso</b><span>Odontóloga · ortodoncia</span></div></div><ul><li>Licenciada en Odontología (Universidad Alfonso X el Sabio, 2002).</li><li>Máster en Ortodoncia y formación en el sistema Invisalign.</li><li>Ortodoncista desde 2002.</li></ul><small>Nº de colegiado 46/2985</small></div></div>
-      <div class="person"><button type="button" class="pbtn" aria-expanded="false" aria-controls="pop-mgil"><img src="img/Maria-Gil-Bowen.jpg" alt="" loading="lazy"><b>María Gil Ruiz</b><span>Higienista dental · periodoncia</span><span class="col">Col. 46/127</span></button><div class="pop" id="pop-mgil" role="region" aria-label="Titulación de María Gil Ruiz"><div class="ph2"><img src="img/Maria-Gil-Bowen.jpg" alt="" loading="lazy"><div><b>María Gil Ruiz</b><span>Higienista dental · periodoncia</span></div></div><ul><li>Higienista dental; trabaja con la Dra. Martí Bowen desde 2003.</li><li>También asiste en cirugía oral y ortodoncia.</li><li>Formación en cirugía e implantología para higienistas.</li></ul><small>Nº de colegiado 46/127</small></div></div>
-      <div class="person"><button type="button" class="pbtn" aria-expanded="false" aria-controls="pop-sara"><img src="img/Sara-Domingo-Peris-Bowen-1.jpg" alt="" loading="lazy"><b>Sara Domingo Peris</b><span>Higienista dental · periodoncia</span><span class="col">Col. 46/1078</span></button><div class="pop" id="pop-sara" role="region" aria-label="Titulación de Sara Domingo Peris"><div class="ph2"><img src="img/Sara-Domingo-Peris-Bowen-1.jpg" alt="" loading="lazy"><div><b>Sara Domingo Peris</b><span>Higienista dental · periodoncia</span></div></div><ul><li>Técnico superior en Higiene Bucodental.</li><li>Técnico en Cuidados Auxiliares de Enfermería.</li><li>Formación en escáner intraoral y en cirugía e implantología para higienistas.</li></ul><small>Nº de colegiado 46/1078</small></div></div>
+    <p class="eq-pista"><span class="raton">Pasa el ratón por encima de cada persona y pulsa para abrir su ficha.</span><span class="dedo">Toca a cada persona para abrir su ficha.</span></p>
+  </div>
+    <!-- equipo:escena --><!-- generado por herramientas/equipo/recortar.py: no editar a mano -->
+    <div class="eq-foto" style="--prop:2.2877;--gente:1.4513;--centro:0.5516">
+      <div class="eq-escena">
+        <img class="eq-base" src="img/equipo/equipo.webp" srcset="img/equipo/equipo-1400.webp 1400w, img/equipo/equipo.webp 2600w" sizes="(max-width:820px) 160vw, 130vw" width="2600" height="1137" alt="El equipo de la Clínica Dental Martí Bowen" loading="lazy" decoding="async">
+        <div class="eq-velo"></div>
+        <img class="eq-sil" data-p="fernando" data-src="img/equipo/fernando-silueta.webp" alt="" style="left:40.885%;top:8.531%;width:11.423%;height:34.828%">
+        <img class="eq-sil" data-p="sara" data-src="img/equipo/sara-silueta.webp" alt="" style="left:24.423%;top:11.961%;width:11.500%;height:81.266%">
+        <img class="eq-sil" data-p="hortensia" data-src="img/equipo/hortensia-silueta.webp" alt="" style="left:66.654%;top:14.160%;width:18.731%;height:77.045%">
+        <img class="eq-sil" data-p="alvaro" data-src="img/equipo/alvaro-silueta.webp" alt="" style="left:33.308%;top:23.483%;width:10.115%;height:67.370%">
+        <img class="eq-sil" data-p="mgil" data-src="img/equipo/mgil-silueta.webp" alt="" style="left:56.577%;top:28.144%;width:12.077%;height:62.797%">
+        <img class="eq-sil" data-p="eva" data-src="img/equipo/eva-silueta.webp" alt="" style="left:42.692%;top:30.079%;width:7.962%;height:60.950%">
+        <img class="eq-sil" data-p="mgarcia" data-src="img/equipo/mgarcia-silueta.webp" alt="" style="left:49.846%;top:28.760%;width:8.308%;height:62.269%">
+        <svg class="eq-zonas" viewBox="0 0 2600 1137" preserveAspectRatio="none" role="group" aria-label="Personas del equipo">
+          <path class="eq-z" data-p="fernando" data-x="46.62" data-y="22.88" d="M1197 100L1177 111L1166 131L1166 169L1180 206L1122 227L1068 303L1096 329L1079 391L1075 424L1096 431L1106 443L1104 434L1127 354L1130 450L1150 387L1163 362L1183 346L1214 346L1232 355L1252 380L1276 438L1281 462L1296 490L1293 450L1297 434L1297 375L1300 373L1330 451L1344 384L1328 335L1357 311L1305 229L1293 220L1252 209L1241 202L1252 164L1241 119L1223 103z"/>
+          <path class="eq-z" data-p="sara" data-x="30.12" data-y="30.74" d="M793 139L768 149L741 178L721 221L704 281L704 302L671 317L650 373L637 420L651 431L664 513L649 556L641 620L650 624L666 663L750 763L756 782L735 859L732 891L706 922L706 938L736 968L739 989L748 1002L773 1016L801 1020L807 999L793 961L792 927L797 910L803 906L805 897L811 896L828 935L813 976L817 993L830 1014L851 1027L856 1042L864 1050L879 1056L903 1056L929 1044L930 1034L900 994L901 965L892 952L899 938L901 915L867 789L864 737L870 714L882 694L889 698L901 664L898 617L884 579L879 529L875 554L871 528L863 515L877 485L880 451L890 435L878 442L882 415L911 402L912 394L896 333L876 294L876 271L860 186L834 149L808 139z"/>
+          <path class="eq-z" data-p="hortensia" data-x="71.56" data-y="30.74" d="M1821 166L1804 179L1766 280L1767 303L1781 324L1754 346L1741 389L1735 443L1753 448L1759 458L1757 465L1746 472L1749 483L1744 490L1741 488L1754 505L1760 525L1768 601L1759 609L1759 630L1777 647L1830 646L1926 659L1934 664L1932 696L1937 719L1951 736L1956 757L1967 763L1988 820L2006 851L2030 945L2034 950L2056 949L2052 987L2081 1007L2085 1026L2096 1034L2141 1030L2144 1021L2140 1006L2117 968L2116 956L2122 949L2109 945L2098 935L2090 873L2127 880L2144 896L2176 904L2203 898L2217 882L2206 865L2173 844L2147 815L2136 811L2123 797L2081 682L2065 618L2051 589L2032 577L1966 555L1979 513L1981 464L1952 330L1945 322L1911 307L1912 292L1922 282L1927 261L1921 224L1895 189L1873 168L1849 164z"/>
+          <path class="eq-z" data-p="alvaro" data-x="38.44" data-y="39.32" d="M1012 270L980 277L963 302L962 327L954 341L957 359L969 367L970 398L902 424L878 445L868 502L876 485L880 521L875 554L872 544L872 567L889 626L920 666L912 679L908 700L907 763L915 772L935 825L945 868L947 905L943 923L959 929L964 936L952 1011L955 1020L970 1029L997 1029L1012 1021L1012 977L1041 995L1046 1016L1056 1024L1089 1025L1105 1016L1099 991L1078 960L1075 948L1083 944L1073 930L1091 923L1101 893L1111 744L1105 735L1093 732L1092 705L1126 619L1118 600L1116 501L1124 487L1115 484L1104 434L1071 424L1032 399L1040 374L1049 368L1055 352L1049 334L1052 312L1043 289L1030 277z"/>
+          <path class="eq-z" data-p="mgil" data-x="62.81" data-y="41.46" d="M1587 331L1567 350L1561 400L1573 441L1548 453L1541 466L1537 582L1544 615L1556 641L1545 647L1543 655L1548 664L1532 687L1506 702L1501 700L1500 693L1498 702L1490 709L1478 732L1473 781L1480 794L1480 783L1487 787L1511 824L1583 903L1593 953L1606 978L1575 1004L1571 1018L1581 1025L1621 1032L1639 1028L1657 1013L1689 1005L1697 999L1692 964L1695 954L1723 1002L1741 1001L1756 989L1760 961L1739 930L1742 910L1736 887L1716 879L1697 880L1674 870L1659 850L1646 798L1651 794L1679 796L1696 792L1744 771L1760 771L1777 737L1782 708L1773 684L1774 650L1761 629L1763 618L1770 612L1772 594L1760 519L1748 493L1749 483L1742 489L1721 464L1675 431L1678 419L1660 403L1661 384L1648 343L1626 327z"/>
+          <path class="eq-z" data-p="eva" data-x="46.56" data-y="44.61" d="M1192 344L1177 349L1161 364L1146 397L1136 435L1130 439L1125 483L1113 486L1115 619L1128 631L1142 662L1159 674L1149 690L1149 712L1156 722L1153 798L1168 850L1162 874L1174 939L1170 1016L1176 1026L1194 1032L1227 1027L1260 1032L1285 1026L1293 1012L1283 937L1300 923L1300 857L1294 819L1296 808L1302 804L1304 761L1299 743L1305 734L1307 696L1291 669L1315 650L1308 576L1309 498L1305 506L1295 486L1297 478L1293 481L1288 474L1279 439L1247 370L1222 349z"/>
+          <path class="eq-z" data-p="mgarcia" data-x="53.88" data-y="43.61" d="M1402 330L1372 339L1356 356L1332 433L1325 441L1331 465L1316 476L1306 506L1298 497L1309 535L1310 634L1304 652L1325 704L1315 757L1320 762L1329 873L1335 889L1339 939L1336 984L1344 1021L1352 1028L1368 1032L1391 1032L1407 1025L1453 1024L1468 1011L1470 993L1479 981L1474 936L1461 927L1461 907L1473 889L1477 867L1480 783L1484 784L1479 763L1480 732L1491 711L1504 702L1494 675L1476 660L1488 629L1499 579L1506 524L1504 492L1493 474L1465 458L1438 365L1417 337z"/>
+        </svg>
+      </div>
+      <div class="eq-panel" aria-hidden="true"><b></b><span class="r"></span><span class="c"></span><span class="v">Ver su ficha</span></div>
     </div>
-</div></section>
+    <!-- /equipo:escena -->
+  <div class="wrap"><ul class="eq-lista" aria-label="Equipo"></ul></div>
+  <!-- fichas: el nombre, el cargo y el nº de colegiado de la foto y de la lista se leen de aquí -->
+  <dialog class="ficha" id="ficha-eva" aria-labelledby="ficha-eva-n">
+    <div class="ficha-c">
+      <img src="img/equipo/eva-ficha.webp" alt="Dra. Eva Martí Bowen" width="900" height="1350" loading="lazy" decoding="async">
+      <div class="ficha-t">
+        <h3 id="ficha-eva-n">Dra. Eva Martí Bowen</h3>
+        <p class="rol">Dirección · Odontología</p>
+        <ul>
+          <li>Doctora en Odontología por la Universitat de València.</li>
+          <li>Máster en Cirugía e Implantología Oral.</li>
+          <li>Miembro del ITI (International Team for Implantology).</li>
+          <li>Dentista desde 2001; al frente de su clínica desde 2003.</li>
+        </ul>
+        <p class="col">Nº de colegiado 46/2703</p>
+        <a class="btn" href="eva-marti-bowen.html">Ver perfil completo</a>
+      </div>
+      <button type="button" class="ficha-x" aria-label="Cerrar" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+  </dialog>
+  <dialog class="ficha" id="ficha-alvaro" aria-labelledby="ficha-alvaro-n">
+    <div class="ficha-c">
+      <img src="img/equipo/alvaro-ficha.webp" alt="Dr. Álvaro Villanueva Castellote" width="900" height="1350" loading="lazy" decoding="async">
+      <div class="ficha-t">
+        <h3 id="ficha-alvaro-n">Dr. Álvaro Villanueva Castellote</h3>
+        <p class="rol">Endodoncia</p>
+        <ul>
+          <li>Doctor en Odontología.</li>
+          <li>Máster en Endodoncia y formación en microcirugía endodóntica.</li>
+          <li>Endodoncista de la clínica desde 2017.</li>
+        </ul>
+        <p class="col">Nº de colegiado 46/4560</p>
+      </div>
+      <button type="button" class="ficha-x" aria-label="Cerrar" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+  </dialog>
+  <dialog class="ficha" id="ficha-fernando" aria-labelledby="ficha-fernando-n">
+    <div class="ficha-c">
+      <img src="img/equipo/fernando-ficha.webp" alt="Dr. Fernando Sánchez García" width="900" height="1323" loading="lazy" decoding="async">
+      <div class="ficha-t">
+        <h3 id="ficha-fernando-n">Dr. Fernando Sánchez García</h3>
+        <p class="rol">Anestesiología y Reanimación</p>
+        <ul>
+          <li>Doctor en Medicina y Cirugía.</li>
+          <li>Especialista en Anestesiología y Reanimación.</li>
+          <li>Se ocupa de la sedación en la cirugía dental.</li>
+        </ul>
+        <p class="col">Nº de colegiado 46/18050</p>
+      </div>
+      <button type="button" class="ficha-x" aria-label="Cerrar" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+  </dialog>
+  <dialog class="ficha" id="ficha-hortensia" aria-labelledby="ficha-hortensia-n">
+    <div class="ficha-c">
+      <img src="img/equipo/hortensia-ficha.webp" alt="Hortensia Segura Alabau" width="900" height="1350" loading="lazy" decoding="async">
+      <div class="ficha-t">
+        <h3 id="ficha-hortensia-n">Hortensia Segura Alabau</h3>
+        <p class="rol">Higienista dental · ortodoncia</p>
+        <ul>
+          <li>Técnico superior en Higiene Bucodental.</li>
+          <li>Técnico en Cuidados Auxiliares de Enfermería.</li>
+        </ul>
+        <p class="col">Nº de colegiado 46/3347</p>
+      </div>
+      <button type="button" class="ficha-x" aria-label="Cerrar" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+  </dialog>
+  <dialog class="ficha" id="ficha-mgarcia" aria-labelledby="ficha-mgarcia-n">
+    <div class="ficha-c">
+      <img src="img/equipo/mgarcia-ficha.webp" alt="María García Obeso" width="900" height="1350" loading="lazy" decoding="async">
+      <div class="ficha-t">
+        <h3 id="ficha-mgarcia-n">María García Obeso</h3>
+        <p class="rol">Odontóloga · ortodoncia</p>
+        <ul>
+          <li>Licenciada en Odontología (Universidad Alfonso X el Sabio, 2002).</li>
+          <li>Máster en Ortodoncia y formación en el sistema Invisalign.</li>
+          <li>Ortodoncista desde 2002.</li>
+        </ul>
+        <p class="col">Nº de colegiado 46/2985</p>
+      </div>
+      <button type="button" class="ficha-x" aria-label="Cerrar" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+  </dialog>
+  <dialog class="ficha" id="ficha-mgil" aria-labelledby="ficha-mgil-n">
+    <div class="ficha-c">
+      <img src="img/equipo/mgil-ficha.webp" alt="María Gil Ruiz" width="900" height="1350" loading="lazy" decoding="async">
+      <div class="ficha-t">
+        <h3 id="ficha-mgil-n">María Gil Ruiz</h3>
+        <p class="rol">Higienista dental · periodoncia</p>
+        <ul>
+          <li>Higienista dental; trabaja con la Dra. Martí Bowen desde 2003.</li>
+          <li>También asiste en cirugía oral y ortodoncia.</li>
+          <li>Formación en cirugía e implantología para higienistas.</li>
+        </ul>
+        <p class="col">Nº de colegiado 46/127</p>
+      </div>
+      <button type="button" class="ficha-x" aria-label="Cerrar" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+  </dialog>
+  <dialog class="ficha" id="ficha-sara" aria-labelledby="ficha-sara-n">
+    <div class="ficha-c">
+      <img src="img/equipo/sara-ficha.webp" alt="Sara Domingo Peris" width="900" height="1350" loading="lazy" decoding="async">
+      <div class="ficha-t">
+        <h3 id="ficha-sara-n">Sara Domingo Peris</h3>
+        <p class="rol">Higienista dental · periodoncia</p>
+        <ul>
+          <li>Técnico superior en Higiene Bucodental.</li>
+          <li>Técnico en Cuidados Auxiliares de Enfermería.</li>
+          <li>Formación en escáner intraoral y en cirugía e implantología para higienistas.</li>
+        </ul>
+        <p class="col">Nº de colegiado 46/1078</p>
+      </div>
+      <button type="button" class="ficha-x" aria-label="Cerrar" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+  </dialog>
+</section>
 
 <section id="calidad" class="soc"><div class="wrap">
   <h2>Compromiso Bowen con la calidad</h2>
@@ -424,7 +595,7 @@ body:JSON.stringify({nombre:v('n'),telefono:v('t'),email:v('e'),motivo:v('m'),co
 function s(){if(h)h.classList.toggle('scrolled',window.scrollY>4)}
 s();addEventListener('scroll',s,{passive:true});
 if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
-var els=document.querySelectorAll('.adc,.card.sv,.person,.step,.rev,.tech .t,.socs li');
+var els=document.querySelectorAll('.adc,.card.sv,.step,.rev,.tech .t,.socs li');
 if(els.length){d.classList.add('rv');
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -6% 0px'});
 var k=[0,50,90,120];
@@ -456,14 +627,42 @@ if(btn)btn.addEventListener('click',function(){pausado=!pausado;btn.setAttribute
 })();
 </script>
 <script>
-(function(){var ps=[].slice.call(document.querySelectorAll('.team .person'));
-function close(p){p.classList.remove('open');p.querySelector('.pbtn').setAttribute('aria-expanded','false')}
-ps.forEach(function(p){var b=p.querySelector('.pbtn');
-b.addEventListener('click',function(e){var o=!p.classList.contains('open');ps.forEach(close);p.classList.remove('closed');if(o){p.classList.add('open');b.setAttribute('aria-expanded','true')}else{p.classList.add('closed');b.blur()}});
-p.addEventListener('mouseleave',function(){p.classList.remove('closed')});
-p.addEventListener('focusout',function(e){if(!p.contains(e.relatedTarget)){close(p);p.classList.remove('closed')}})});
-document.addEventListener('keydown',function(e){if(e.key==='Escape'){ps.forEach(function(p){if(p.classList.contains('open')||p.contains(document.activeElement)){close(p);p.classList.add('closed')}})}});
-document.addEventListener('click',function(e){ps.forEach(function(p){if(!p.contains(e.target))close(p)})});
+/* equipo: contorno y recuadro al pasar el ratón; ficha al pulsar */
+(function(){
+var sec=document.getElementById('equipo'),foto=sec.querySelector('.eq-foto'),esc=sec.querySelector('.eq-escena'),panel=sec.querySelector('.eq-panel'),lista=sec.querySelector('.eq-lista');
+var datos={},sils={},origen=null;
+[].forEach.call(sec.querySelectorAll('.ficha'),function(d){
+  var id=d.id.replace('ficha-',''),q=function(s){return d.querySelector(s).textContent};
+  datos[id]={ficha:d,nombre:q('h3'),rol:q('.rol'),col:q('.col')};
+  d.addEventListener('click',function(e){if(e.target===d||e.target.closest('.ficha-x'))d.close()});
+  d.addEventListener('close',function(){quitar();if(origen){origen.focus({preventScroll:true});quitar()}origen=null});
+  var li=document.createElement('li'),b=document.createElement('button');b.type='button';b.setAttribute('aria-haspopup','dialog');
+  b.innerHTML='<span><b></b><span></span></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>';
+  b.querySelector('b').textContent=datos[id].nombre;b.querySelector('span span').textContent=datos[id].rol;
+  b.addEventListener('click',function(){abrir(id,b)});li.appendChild(b);lista.appendChild(li)});
+[].forEach.call(sec.querySelectorAll('.eq-sil'),function(i){sils[i.dataset.p]=i});
+function abrir(id,desde){quitar();origen=desde;datos[id].ficha.showModal()}
+function quitar(){esc.classList.remove('on');panel.classList.remove('on');for(var k in sils)sils[k].classList.remove('on')}
+function poner(z){
+  var id=z.dataset.p,d=datos[id];quitar();
+  sils[id].classList.add('on');esc.classList.add('on');
+  panel.querySelector('b').textContent=d.nombre;panel.querySelector('.r').textContent=d.rol;panel.querySelector('.c').textContent=d.col;
+  var x=esc.offsetLeft+esc.offsetWidth*z.dataset.x/100-panel.offsetWidth/2,y=esc.offsetHeight*z.dataset.y/100;
+  x=Math.max(12,Math.min(x,foto.clientWidth-panel.offsetWidth-12));y=Math.min(y,foto.clientHeight-panel.offsetHeight-12);
+  panel.style.transform='translate('+Math.round(x)+'px,'+Math.round(y)+'px)';panel.classList.add('on')}
+[].forEach.call(sec.querySelectorAll('.eq-z'),function(z){
+  var id=z.dataset.p;
+  z.setAttribute('role','button');z.setAttribute('tabindex','0');z.setAttribute('aria-haspopup','dialog');
+  z.setAttribute('aria-label',datos[id].nombre+', '+datos[id].rol+'. Ver su ficha');
+  z.addEventListener('pointerenter',function(e){if(e.pointerType!=='touch')poner(z)});
+  z.addEventListener('pointerleave',function(e){if(e.pointerType!=='touch')quitar()});
+  z.addEventListener('focus',function(){if(z.matches(':focus-visible'))poner(z)});
+  z.addEventListener('blur',quitar);
+  z.addEventListener('click',function(){abrir(id,z)});
+  z.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();abrir(id,z)}})});
+/* las siluetas se cargan al acercarse a la sección, para que el primer contorno salga al instante */
+function cargar(){for(var k in sils)if(sils[k].dataset.src){sils[k].src=sils[k].dataset.src;sils[k].removeAttribute('data-src')}}
+if('IntersectionObserver' in window){var o=new IntersectionObserver(function(e){if(e[0].isIntersecting){o.disconnect();cargar()}},{rootMargin:'600px'});o.observe(foto)}else cargar();
 })();
 </script>
 </body>
