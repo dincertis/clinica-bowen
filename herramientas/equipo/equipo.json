@@ -1,8 +1,8 @@
 {
-  "_ayuda": "Coordenadas en píxeles de la foto reducida a 1600 px de ancho. caja: [x0,y0,x1,y1] que encierra a la persona. si: puntos que están sobre ella. no: puntos cercanos que no lo están (vecinos, sofá). panel: dónde se centra el recuadro con su nombre (justo debajo de la cara). El orden es de atrás hacia delante.",
+  "_ayuda": "Coordenadas en píxeles de la foto reducida a 1600 px de ancho. caja: [x0,y0,x1,y1] que encierra a la persona. si: puntos que están sobre ella. no: puntos cercanos que no lo están (vecinos, sofá). panel: dónde se centra el recuadro con su nombre (debajo de la cara, o a un lado si ahí taparía a otra persona). El orden es de atrás hacia delante.",
   "encuadre": [395, 1370],
   "personas": {
-    "fernando":  {"caja": [656, 60, 836, 300],   "si": [[745,100],[740,170],[700,180],[790,180],[680,235],[815,235]], "no": [[740,260],[860,240],[620,220]], "panel": [746, 160]},
+    "fernando":  {"caja": [656, 60, 836, 300],   "si": [[745,100],[740,170],[700,180],[790,180],[680,235],[815,235]], "no": [[740,260],[860,240],[620,220]], "panel": [905, 92]},
     "sara":      {"caja": [390, 84, 576, 652],   "si": [[490,140],[480,280],[500,430],[465,585],[540,630],[530,560],[475,395],[520,200],[555,240]], "no": [[610,300],[460,640],[445,500],[340,420]], "panel": [482, 215]},
     "hortensia":     {"caja": [1067, 99, 1366, 638], "si": [[1138,160],[1140,240],[1190,350],[1230,440],[1260,540],[1290,610],[1325,525],[1100,300],[1165,120]], "no": [[1240,250],[1030,330],[1150,470],[1330,240],[1210,500]], "panel": [1145, 215]},
     "alvaro":    {"caja": [538, 165, 690, 635],  "si": [[620,210],[615,320],[630,460],[605,600],[655,600],[600,520],[655,510]], "no": [[500,300],[740,340],[560,570],[700,420],[740,200]], "panel": [615, 275]},

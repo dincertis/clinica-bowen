@@ -234,8 +234,8 @@ footer .row>div:first-child{flex:1 1 420px;max-width:620px}
 .eq-sil{max-width:none;opacity:0;pointer-events:none;filter:drop-shadow(0 0 1.5px #fff) drop-shadow(0 0 2px #fff) drop-shadow(0 0 16px #ffe9c4);transition:opacity 180ms ease}
 .eq-sil.on{opacity:1}
 .eq-z{fill:transparent;cursor:pointer;outline:none;pointer-events:all}
-.eq-panel{position:absolute;left:0;top:0;width:max-content;max-width:calc(100% - 24px);padding:12px 18px 13px;border-radius:12px;background:#ffffffbd;-webkit-backdrop-filter:blur(14px) saturate(160%);backdrop-filter:blur(14px) saturate(160%);box-shadow:0 0 0 1px #ffffff80,0 14px 34px #1f1c1940;text-align:center;line-height:1.35;pointer-events:none;opacity:0;transition:opacity 160ms ease}
-.eq-panel.on{opacity:1}
+.eq-panel{position:absolute;left:0;top:0;width:max-content;max-width:calc(100% - 24px);padding:12px 18px 13px;border-radius:12px;background:#ffffffbd;-webkit-backdrop-filter:blur(14px) saturate(160%);backdrop-filter:blur(14px) saturate(160%);box-shadow:0 0 0 1px #ffffff80,0 14px 34px #1f1c1940;text-align:center;line-height:1.35;cursor:pointer;pointer-events:none;opacity:0;transition:opacity 160ms ease}
+.eq-panel.on{opacity:1;pointer-events:auto}
 .eq-panel b,.eq-panel span{display:block}
 .eq-panel b{font-family:"Jost",system-ui,sans-serif;font-weight:500;font-size:1.12rem;color:#2f2c28}
 .eq-panel .r{font-size:.9rem;color:#38342e}.eq-panel .c{font-size:.8rem;color:#38342e}
@@ -375,7 +375,7 @@ html:has(.ficha[open]){overflow:hidden;scrollbar-gutter:stable}
         <img class="eq-sil" data-p="eva" data-src="img/equipo/eva-silueta.webp" alt="" style="left:42.692%;top:30.079%;width:7.962%;height:60.950%">
         <img class="eq-sil" data-p="mgarcia" data-src="img/equipo/mgarcia-silueta.webp" alt="" style="left:49.846%;top:28.760%;width:8.308%;height:62.269%">
         <svg class="eq-zonas" viewBox="0 0 2600 1137" preserveAspectRatio="none" role="group" aria-label="Personas del equipo">
-          <path class="eq-z" data-p="fernando" data-x="46.62" data-y="22.88" d="M1197 100L1177 111L1166 131L1166 169L1180 206L1122 227L1068 303L1096 329L1079 391L1075 424L1096 431L1106 443L1104 434L1127 354L1130 450L1150 387L1163 362L1183 346L1214 346L1232 355L1252 380L1276 438L1281 462L1296 490L1293 450L1297 434L1297 375L1300 373L1330 451L1344 384L1328 335L1357 311L1305 229L1293 220L1252 209L1241 202L1252 164L1241 119L1223 103z"/>
+          <path class="eq-z" data-p="fernando" data-x="56.56" data-y="13.15" d="M1197 100L1177 111L1166 131L1166 169L1180 206L1122 227L1068 303L1096 329L1079 391L1075 424L1096 431L1106 443L1104 434L1127 354L1130 450L1150 387L1163 362L1183 346L1214 346L1232 355L1252 380L1276 438L1281 462L1296 490L1293 450L1297 434L1297 375L1300 373L1330 451L1344 384L1328 335L1357 311L1305 229L1293 220L1252 209L1241 202L1252 164L1241 119L1223 103z"/>
           <path class="eq-z" data-p="sara" data-x="30.12" data-y="30.74" d="M793 139L768 149L741 178L721 221L704 281L704 302L671 317L650 373L637 420L651 431L664 513L649 556L641 620L650 624L666 663L750 763L756 782L735 859L732 891L706 922L706 938L736 968L739 989L748 1002L773 1016L801 1020L807 999L793 961L792 927L797 910L803 906L805 897L811 896L828 935L813 976L817 993L830 1014L851 1027L856 1042L864 1050L879 1056L903 1056L929 1044L930 1034L900 994L901 965L892 952L899 938L901 915L867 789L864 737L870 714L882 694L889 698L901 664L898 617L884 579L879 529L875 554L871 528L863 515L877 485L880 451L890 435L878 442L882 415L911 402L912 394L896 333L876 294L876 271L860 186L834 149L808 139z"/>
           <path class="eq-z" data-p="hortensia" data-x="71.56" data-y="30.74" d="M1821 166L1804 179L1766 280L1767 303L1781 324L1754 346L1741 389L1735 443L1753 448L1759 458L1757 465L1746 472L1749 483L1744 490L1741 488L1754 505L1760 525L1768 601L1759 609L1759 630L1777 647L1830 646L1926 659L1934 664L1932 696L1937 719L1951 736L1956 757L1967 763L1988 820L2006 851L2030 945L2034 950L2056 949L2052 987L2081 1007L2085 1026L2096 1034L2141 1030L2144 1021L2140 1006L2117 968L2116 956L2122 949L2109 945L2098 935L2090 873L2127 880L2144 896L2176 904L2203 898L2217 882L2206 865L2173 844L2147 815L2136 811L2123 797L2081 682L2065 618L2051 589L2032 577L1966 555L1979 513L1981 464L1952 330L1945 322L1911 307L1912 292L1922 282L1927 261L1921 224L1895 189L1873 168L1849 164z"/>
           <path class="eq-z" data-p="alvaro" data-x="38.44" data-y="39.32" d="M1012 270L980 277L963 302L962 327L954 341L957 359L969 367L970 398L902 424L878 445L868 502L876 485L880 521L875 554L872 544L872 567L889 626L920 666L912 679L908 700L907 763L915 772L935 825L945 868L947 905L943 923L959 929L964 936L952 1011L955 1020L970 1029L997 1029L1012 1021L1012 977L1041 995L1046 1016L1056 1024L1089 1025L1105 1016L1099 991L1078 960L1075 948L1083 944L1073 930L1091 923L1101 893L1111 744L1105 735L1093 732L1092 705L1126 619L1118 600L1116 501L1124 487L1115 484L1104 434L1071 424L1032 399L1040 374L1049 368L1055 352L1049 334L1052 312L1043 289L1030 277z"/>
@@ -630,7 +630,7 @@ if(btn)btn.addEventListener('click',function(){pausado=!pausado;btn.setAttribute
 /* equipo: contorno y recuadro al pasar el ratón; ficha al pulsar */
 (function(){
 var sec=document.getElementById('equipo'),foto=sec.querySelector('.eq-foto'),esc=sec.querySelector('.eq-escena'),panel=sec.querySelector('.eq-panel'),lista=sec.querySelector('.eq-lista');
-var datos={},sils={},origen=null;
+var datos={},sils={},origen=null,actual=null,raton=false,espera;
 [].forEach.call(sec.querySelectorAll('.ficha'),function(d){
   var id=d.id.replace('ficha-',''),q=function(s){return d.querySelector(s).textContent};
   datos[id]={ficha:d,nombre:q('h3'),rol:q('.rol'),col:q('.col')};
@@ -642,9 +642,9 @@ var datos={},sils={},origen=null;
   b.addEventListener('click',function(){abrir(id,b)});li.appendChild(b);lista.appendChild(li)});
 [].forEach.call(sec.querySelectorAll('.eq-sil'),function(i){sils[i.dataset.p]=i});
 function abrir(id,desde){quitar();origen=desde;datos[id].ficha.showModal()}
-function quitar(){esc.classList.remove('on');panel.classList.remove('on');for(var k in sils)sils[k].classList.remove('on')}
+function quitar(){clearTimeout(espera);esc.classList.remove('on');panel.classList.remove('on');for(var k in sils)sils[k].classList.remove('on')}
 function poner(z){
-  var id=z.dataset.p,d=datos[id];quitar();
+  var id=z.dataset.p,d=datos[id];quitar();actual=z;
   sils[id].classList.add('on');esc.classList.add('on');
   panel.querySelector('b').textContent=d.nombre;panel.querySelector('.r').textContent=d.rol;panel.querySelector('.c').textContent=d.col;
   var x=esc.offsetLeft+esc.offsetWidth*z.dataset.x/100-panel.offsetWidth/2,y=esc.offsetHeight*z.dataset.y/100;
@@ -654,12 +654,17 @@ function poner(z){
   var id=z.dataset.p;
   z.setAttribute('role','button');z.setAttribute('tabindex','0');z.setAttribute('aria-haspopup','dialog');
   z.setAttribute('aria-label',datos[id].nombre+', '+datos[id].rol+'. Ver su ficha');
-  z.addEventListener('pointerenter',function(e){if(e.pointerType!=='touch')poner(z)});
-  z.addEventListener('pointerleave',function(e){if(e.pointerType!=='touch')quitar()});
-  z.addEventListener('focus',function(){if(z.matches(':focus-visible'))poner(z)});
-  z.addEventListener('blur',quitar);
+  z.addEventListener('pointerenter',function(e){if(e.pointerType!=='touch'){poner(z);raton=true}});
+  z.addEventListener('pointerleave',function(e){if(e.pointerType!=='touch')soltar()});
+  z.addEventListener('focus',function(){if(z.matches(':focus-visible')){poner(z);raton=false}});
+  z.addEventListener('blur',function(){if(!raton)quitar()});
   z.addEventListener('click',function(){abrir(id,z)});
   z.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();abrir(id,z)}})});
+/* el recuadro también se pulsa: al ir hacia él hay un margen para no perder a la persona por el camino */
+function soltar(){clearTimeout(espera);espera=setTimeout(quitar,280)}
+panel.addEventListener('pointerenter',function(){clearTimeout(espera)});
+panel.addEventListener('pointerleave',soltar);
+panel.addEventListener('click',function(){if(actual)abrir(actual.dataset.p,actual)});
 /* las siluetas se cargan al acercarse a la sección, para que el primer contorno salga al instante */
 function cargar(){for(var k in sils)if(sils[k].dataset.src){sils[k].src=sils[k].dataset.src;sils[k].removeAttribute('data-src')}}
 if('IntersectionObserver' in window){var o=new IntersectionObserver(function(e){if(e[0].isIntersecting){o.disconnect();cargar()}},{rootMargin:'600px'});o.observe(foto)}else cargar();
